@@ -1,16 +1,8 @@
 <Solution>
-  <Folder Name="/APIGateways/">
-    <Project Path="APIGateways/WebAPIGateway/WebAPIGateway.csproj" Id="274154ee-1f83-4c13-bf16-ee1123424f5f" />
-  </Folder>
-  <Folder Name="/BackendServices/">
-    <Project Path="BackendServices/CoreBackendService/CoreBackendService.csproj" Id="8161941f-99e9-45e4-9192-b8db40e1dc2a" />
-  </Folder>
-  <Folder Name="/Clients/">
-    <Project Path="Clients/ReactClient/reactclient.esproj">
-      <Build />
-      <Deploy />
-    </Project>
-  </Folder>
+  <Project Path="reactclient/reactclient.esproj">
+    <Build />
+    <Deploy />
+  </Project>
   <Project Path="docker-compose.dcproj">
     <Build />
   </Project>
