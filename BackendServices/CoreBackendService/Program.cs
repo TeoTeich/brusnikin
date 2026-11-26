@@ -1,23 +1,34 @@
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
+builder.Services.AddSwaggerGen();
+builder.Services.AddHealthChecks();
+
+var connectionString = builder.Configuration.GetConnectionString("PostgreSQL");
+
+builder.Services.AddDbContextFactory<AppDbContext>(
+    options => options
+        .UseNpgsql(connectionString)
+        .UseLazyLoadingProxies() 
+);
+
+// hosted services 
+builder.Services.AddHostedService<DatabaseInitializationService>(sp =>
+{
+    var contextFactory = sp.GetRequiredService<IDbContextFactory<AppDbContext>>();
+    var logger = sp.GetRequiredService<ILogger<DatabaseInitializationService>>();
+
+    return new DatabaseInitializationService(contextFactory, logger);
+});
+
+builder.Services.AddExceptionHandler<GlobalExceptionHandler>();
+builder.Services.AddProblemDetails();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
-
-app.UseHttpsRedirection();
-
-app.UseAuthorization();
-
+app.UseSwagger();
+app.UseExceptionHandler();
 app.MapControllers();
+app.MapHealthChecks("/health");
 
-app.Run();
+app.Run(); 
