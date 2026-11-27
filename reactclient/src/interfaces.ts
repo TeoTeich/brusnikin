@@ -1,3 +1,55 @@
+export interface Person {
+  id: string;
+  profile_id: string;
+  full_name: string;
+  avatar: string;
+  image: string;
+  avatar_thumb: string;
+  image_thumb: string;
+  work_description: string;
+  preview_text: string;
+}
+
+export interface Section {
+  title: string;
+  description: string;
+  team_members: Person[];
+}
+
+export interface HistorySection {
+  title: string;
+  description: string;
+  phone: string;
+  email: string;
+  facebook: string;
+  instagram: string;
+  twitter: string | null;
+}
+
+export interface BrusnikinSection {
+  id: string;
+  profile_id: string;
+  full_name: string;
+  avatar: string;
+  image: string;
+  avatar_thumb: string;
+  image_thumb: string;
+  work_description: string;
+  preview_text: string;
+}
+
+export interface TheaterData {
+  description: string;
+  image: string;
+  image_thumb: string;
+  history_section: HistorySection;
+  brusnikin_section: BrusnikinSection;
+  masters_section: Section;
+  main_section: Section;
+  second_course_section: Partial<Section>;
+  junior_course_section: Section;
+}
+
 export interface Actor {
   id: string;
   profile_id: string;
