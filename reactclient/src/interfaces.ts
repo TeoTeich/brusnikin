@@ -210,3 +210,12 @@ export interface ITheatreResponse {
   poster: PosterItem[];
   events: EventsMap;
 }
+
+export interface ContactItem {
+  title: string;
+  description: string;
+}
+
+export interface ContactsResponse {
+  contacts: ContactItem[];
+}

@@ -1,7 +1,9 @@
-import { Routes, Route, Link, Navigate } from "react-router-dom";
+import { Routes, Route, Link } from "react-router-dom";
 import Header from "./components/Header";
 import IndexPage from "./pages/index";
 import PerformancesPage from "./pages/PerformancesPage";
+import ContactsPage from "./pages/ContactsPage";
+import TheaterPage from "./pages/TheaterPage";
 import "./App.css";
 
 function App() {
@@ -11,8 +13,8 @@ function App() {
       <Routes>
         <Route path="/" element={<IndexPage />} />
         <Route path="/performances" element={<PerformancesPage />} />
-        {/* алиас на старый путь, чтобы существующие ссылки не сломались */}
-        <Route path="/test" element={<Navigate to="/performances" replace />} />
+        <Route path="/theater" element={<TheaterPage />} />
+        <Route path="/contacts" element={<ContactsPage />} />
         <Route
           path="*"
           element={
