@@ -181,7 +181,7 @@ export interface PosterItem {
   edinoepole: boolean;
 }
 
-export interface Event {
+export interface EventPreview {
   id: string;
   release_date: string;
   place: string;
@@ -199,7 +199,7 @@ export interface Event {
  * Events grouped by day, where the key is a date string in "YYYY-MM-DD" format.
  * Example: { "2018-01-17": [ ... ], "2018-04-17": [ ... ] }
  */ 
-export type EventsMap = Record<string, Event[]>;
+export type EventPreviewsMap = Record<string, EventPreview[]>;
 
 
 export interface ITheatreResponse {
@@ -208,7 +208,7 @@ export interface ITheatreResponse {
   repertory: RepertoryItem[];
   articles: Article[];
   poster: PosterItem[];
-  events: EventsMap;
+  events: EventPreviewsMap;
 }
 
 export interface ContactItem {
@@ -218,4 +218,30 @@ export interface ContactItem {
 
 export interface ContactsResponse {
   contacts: ContactItem[];
+} 
+
+export interface Category {
+  id: string;
+  name: string;
+  slug: string;
+}
+
+export interface Event {
+  id: string;
+  release_date: string;
+  place: string;
+  name: string;
+  time: string;
+  image: string;
+  image_thumb: string;
+  premiere: boolean;
+  categories: Category[];
+  url: string;
+  code: string | null;
+  intickets_code: string;
+  edinoepole: boolean;
+}
+
+export interface EventsResponse {
+  events: Event[];
 }

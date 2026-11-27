@@ -4,6 +4,7 @@ import IndexPage from "./pages/index";
 import PerformancesPage from "./pages/PerformancesPage";
 import ContactsPage from "./pages/ContactsPage";
 import TheaterPage from "./pages/TheaterPage";
+import AfishaPage from "./pages/AfishaPage";
 import "./App.css";
 
 function App() {
@@ -13,7 +14,8 @@ function App() {
       <Routes>
         <Route path="/" element={<IndexPage />} />
         <Route path="/performances" element={<PerformancesPage />} />
-        <Route path="/theater" element={<TheaterPage />} />
+        <Route path="/collective" element={<TheaterPage />} />
+        <Route path="/afisha" element={<AfishaPage />} />
         <Route path="/contacts" element={<ContactsPage />} />
         <Route
           path="*"

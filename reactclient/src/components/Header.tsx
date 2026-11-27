@@ -28,12 +28,20 @@ export default function Header() {
             Репертуар
           </NavLink>
           <NavLink
-            to="/theater"
+            to="/collective"
             className={({ isActive }) =>
               "site-header__link" + (isActive ? " site-header__link--active" : "")
             }
           >
-            О театре
+            Коллектив
+          </NavLink>
+          <NavLink
+            to="/afisha"
+            className={({ isActive }) =>
+              "site-header__link" + (isActive ? " site-header__link--active" : "")
+            }
+          >
+            Афиша 
           </NavLink>
           <NavLink
             to="/contacts"
