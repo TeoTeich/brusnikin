@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 import type {
   PerformancePreview, 
-  PerformancesResponse  
+  PerformancesResponse, 
+  PerformanceCategory,   
 } from "../interfaces/performance"; 
 import "./PerformancesPage.css";
 
+const API_BASE = "https://api.masterbrus.com/performances";
+
 export default function PerformancesPage() {
+  const [categories, setCategories] = useState<PerformanceCategory[]>([]);
+  const [selectedCategory, setSelectedCategory] = useState<string>("tekuschie");
+
   const [performances, setPerformances] = useState<PerformancePreview[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -19,16 +25,17 @@ export default function PerformancesPage() {
         setError(null);
 
         const res = await fetch(
-          "https://api.masterbrus.com/performances?category_name=tekuschie",
+          `${API_BASE}?category_name=${encodeURIComponent(selectedCategory)}`,
           { signal: controller.signal },
         );
-
-        if (!res.ok) {
-          throw new Error(`Request failed: ${res.status} ${res.statusText}`);
-        }
+        if (!res.ok) throw new Error(`Request failed: ${res.status} ${res.statusText}`);
 
         const data: PerformancesResponse = await res.json();
         
+        if (data.categories?.length) {
+          setCategories(data.categories);
+        }
+
         const normalized: PerformancePreview[] = (data.performances ?? []).map((p) => ({
             ...p,
             directors: p.directors ?? [],
@@ -46,41 +53,69 @@ export default function PerformancesPage() {
 
     load();
     return () => controller.abort();
-  }, []);
- if (loading) return <p className="performances__message">Загрузка…</p>;
-  if (error) return <p className="performances__message performances__message--error">Ошибка: {error}</p>;
-  if (performances.length === 0) return <p className="performances__message">Спектакли не найдены.</p>;
+  }, [selectedCategory]);
 
   return (
     <div className="performances">
       <h1 className="performances__heading">Репертуар</h1>
-      <div className="performances__list">
-      {performances.map((p) => (
-        <article key={p.id} className="performance">
-            <img
-            className="performance__image"
-            src={p.image}
-            alt={p.name}
-            loading="lazy"
-            />
-            <div className="performance__body">
-            <h2 className="performance__title">{p.name}</h2>
-            <p className="performance__subtitle">{p.title}</p>
-            {(p.directors??[]).length > 0 && (
-                <p className="performance__meta">
-                <strong>Режиссёр:</strong> {p.directors??[].join(", ")}
-                </p>
-            )}
-            {(p.upcoming_dates??[]).length > 0 && (
-                <p className="performance__meta">
-                <strong>Ближайшие даты:</strong>{" "}
-                {p.upcoming_dates??[].map((d) => formatShortDate(d)).join(", ")}
-                </p>
-            )}
-            </div>
-        </article>
-        ))}
-      </div>
+
+      {categories.length > 0 && (
+        <div className="performances__filter">
+          <label className="performances__filter-label" htmlFor="category-select">
+            Категория
+          </label>
+          <select
+            id="category-select"
+            className="performances__select"
+            value={selectedCategory}
+            onChange={(e) => setSelectedCategory(e.target.value)}
+          >
+            {categories.map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.name}
+              </option>
+            ))}
+          </select>
+        </div>
+      )}
+
+      {loading && <p className="performances__message">Загрузка…</p>}
+      {!loading && error && (
+        <p className="performances__message performances__message--error">Ошибка: {error}</p>
+      )}
+      {!loading && !error && performances.length === 0 && (
+        <p className="performances__message">Спектакли не найдены.</p>
+      )}
+
+      {!loading && !error && performances.length > 0 && (
+        <div className="performances__list">
+          {performances.map((p) => (
+            <article key={p.id} className="performance">
+              <img
+                className="performance__image"
+                src={p.image}
+                alt={p.name}
+                loading="lazy"
+              />
+              <div className="performance__body">
+                <h2 className="performance__title">{p.name}</h2>
+                <p className="performance__subtitle">{p.title}</p>
+                {(p.directors??[]).length > 0 && (
+                  <p className="performance__meta">
+                    <strong>Режиссёр:</strong> {p.directors??[].join(", ")}
+                  </p>
+                )}
+                {(p.upcoming_dates??[]).length > 0 && (
+                  <p className="performance__meta">
+                    <strong>Ближайшие даты:</strong>{" "}
+                    {p.upcoming_dates??[].map((d) => formatShortDate(d)).join(", ")}
+                  </p>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

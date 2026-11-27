@@ -80,3 +80,14 @@ export interface SponsorCategory {
 export interface PerformancesResponse {
   performances: PerformancePreview[];
 }
+
+export interface PerformanceCategory {
+  id: string;
+  name: string;
+  slug: string;
+}
+
+export interface PerformancesResponse {
+  categories: PerformanceCategory[];
+  performances: PerformancePreview[]; 
+}

@@ -94,4 +94,36 @@
 
 .performances__message--error {
   color: #c0392b;
+} 
+
+.performances__filter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.performances__filter-label {
+  font-size: 14px;
+  color: #666;
+}
+
+.performances__select {
+  font: inherit;
+  font-size: 15px;
+  padding: 8px 36px 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  color: #1a1a1a;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path fill='%23666' d='M1 1l5 5 5-5'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+.performances__select:focus {
+  outline: 2px solid #999;
+  outline-offset: 1px;
 }
