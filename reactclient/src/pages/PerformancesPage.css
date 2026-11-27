@@ -1,0 +1,97 @@
+/* One performance entry: text + thumbnail side by side */
+.performance {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.performance:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.performance__image {
+  flex: 0 0 120px;
+  width: 120px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+.performance__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Page wrapper */
+.performances {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px 80px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1a1a1a;
+}
+
+.performances__heading {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0 0 32px;
+}
+
+/* The list itself */
+.performances__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* One performance entry */
+.performance {
+  padding: 20px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.performance:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Title (e.g. "Небесный почтальон Федя Булкин") */
+.performance__title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+/* Subtitle / description ("Записки из тетради…") */
+.performance__subtitle {
+  font-size: 15px;
+  color: #444;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+/* Metadata lines: "Режиссер…", "Ближайшие даты…" */
+.performance__meta {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 4px;
+}
+
+.performance__meta strong {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Loading / error / empty states */
+.performances__message {
+  padding: 40px 16px;
+  font-family: system-ui, sans-serif;
+  color: #666;
+}
+
+.performances__message--error {
+  color: #c0392b;
+}
