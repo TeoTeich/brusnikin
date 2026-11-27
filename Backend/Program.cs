@@ -7,7 +7,6 @@ builder.Services.AddHealthChecks();
 var app = builder.Build();
 
 app.UseSwagger();
-app.UseExceptionHandler();
 app.MapControllers(); 
 
 app.Run();
