@@ -545,6 +545,21 @@ select:focus-visible {
   text-transform: uppercase;
 }
 
+.afisha__title-button {
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.afisha__title-button[aria-pressed="true"] {
+  color: var(--ink);
+}
+
 .afisha__date-day {
   font: 400 44px/1 var(--serif);
   letter-spacing: -0.04em;

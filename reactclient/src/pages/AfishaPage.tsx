@@ -18,6 +18,7 @@ export default function PerformancesPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [selectedMonth, setSelectedMonth] = useState<string>("all");
+  const [selectedTitle, setSelectedTitle] = useState<string | null>(null);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -62,10 +63,12 @@ export default function PerformancesPage() {
 
   const filtered = useMemo(
     () =>
-      selectedMonth === "all"
-        ? events
-        : events.filter((e) => monthKey(e.release_date) === selectedMonth),
-    [events, selectedMonth],
+      events.filter(
+        (e) =>
+          (selectedMonth === "all" || monthKey(e.release_date) === selectedMonth) &&
+          (selectedTitle === null || e.name === selectedTitle),
+      ),
+    [events, selectedMonth, selectedTitle],
   );
 
   const grouped: GroupedDay[] = useMemo(() => {
@@ -107,7 +110,16 @@ export default function PerformancesPage() {
         <ul className="afisha__titles" aria-label="Все спектакли">
           {uniqueTitles.map((title) => (
             <li key={title} className="afisha__titles-item">
-              {title}
+              <button
+                type="button"
+                className="afisha__title-button"
+                aria-pressed={selectedTitle === title}
+                onClick={() =>
+                  setSelectedTitle((current) => (current === title ? null : title))
+                }
+              >
+                {title}
+              </button>
             </li>
           ))}
         </ul>
