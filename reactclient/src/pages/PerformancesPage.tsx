@@ -3,7 +3,7 @@ import type {
   PerformancePreview, 
   PerformancesResponse, 
   PerformanceCategory,   
-} from "../interfaces/performance"; 
+} from "../interfaces"; 
 import "./PerformancesPage.css";
 
 const API_BASE = "https://api.masterbrus.com/performances";

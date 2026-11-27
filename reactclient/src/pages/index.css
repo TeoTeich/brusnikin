@@ -1,0 +1,253 @@
+/* Обёртка страницы — как .performances */
+.index-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px 80px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1a1a1a;
+}
+
+.index-page__message {
+  padding: 40px 16px;
+  color: #666;
+}
+
+.index-page__message--error {
+  color: #c0392b;
+}
+
+/* Секции */
+.index-section {
+  margin-bottom: 48px;
+}
+
+.index-section__heading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 24px;
+}
+
+/* Видео */
+.index-video {
+  width: 100%;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+/* Репертуар — вертикальный список */
+.index-repertory {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.repertory-card {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.repertory-card:last-child {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.repertory-card__image {
+  flex: 0 0 120px;
+  width: 120px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+.repertory-card__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.repertory-card__title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+
+.repertory-card__subtitle {
+  font-size: 15px;
+  color: #444;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.repertory-card__meta {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 4px;
+}
+
+.repertory-card__meta strong {
+  font-weight: 600;
+  color: #333;
+}
+
+/* События — список по дням */
+.index-events {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.index-events__day {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 16px;
+}
+
+.index-events__date {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.index-events__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.event-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.event-item__image {
+  flex: 0 0 60px;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  background: #f0f0f0;
+}
+
+.event-item__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.event-item__title {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 2px;
+}
+
+.event-item__place,
+.event-item__time {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.event-item__aside {
+  text-align: right;
+}
+
+.event-item__link {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #1a1a1a;
+  text-decoration: underline;
+}
+
+/* Статьи — сетка */
+.index-articles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.article-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.article-card__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.article-card__body {
+  padding: 16px;
+}
+
+.article-card__title {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  line-height: 1.3;
+}
+
+.article-card__tags {
+  font-size: 13px;
+  color: #888;
+  margin: 0 0 6px;
+}
+
+.article-card__date {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+/* Афиша */
+.index-poster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.poster-card {
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.poster-card__image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background: #f0f0f0;
+}
+
+.poster-card__body {
+  padding: 16px;
+}
+
+.poster-card__title {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 6px;
+}
+
+.poster-card__place,
+.poster-card__date {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 4px;
+}
+
+.poster-card__link {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #1a1a1a;
+  text-decoration: underline;
+}
