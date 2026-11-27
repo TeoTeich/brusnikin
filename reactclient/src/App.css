@@ -1,0 +1,668 @@
+:root {
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+  color: #24211f;
+  background: #f5f1e9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --paper: #f5f1e9;
+  --ink: #24211f;
+  --muted: #77716a;
+  --line: #d9d2c7;
+  --accent: #b83d30;
+  --serif: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.site-header {
+  position: relative;
+  z-index: 1;
+  color: var(--paper);
+  background: var(--ink);
+}
+
+.site-header__inner,
+.index-page,
+.performances,
+.afisha,
+.contacts-page,
+.theater {
+  width: min(100% - 48px, 1120px);
+  margin-inline: auto;
+}
+
+.site-header__inner {
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.site-header__logo {
+  max-width: 240px;
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 1.1;
+  text-decoration: none;
+}
+
+.site-header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 26px;
+}
+
+.site-header__link {
+  padding: 8px 0;
+  color: #c9c1b6;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 160ms ease;
+}
+
+.site-header__link:hover,
+.site-header__link--active {
+  color: #fff;
+}
+
+.site-header__link--active {
+  box-shadow: inset 0 -2px var(--accent);
+}
+
+.index-page,
+.performances,
+.afisha,
+.contacts-page,
+.theater {
+  padding-block: 56px 96px;
+}
+
+.afisha__heading,
+.performances__heading,
+.contacts-page__heading,
+.theater__heading {
+  margin: 0 0 36px;
+  font: 400 clamp(42px, 7vw, 76px)/0.98 var(--serif);
+  letter-spacing: -0.045em;
+}
+
+.index-section {
+  margin-bottom: clamp(48px, 8vw, 96px);
+}
+
+.index-section__heading,
+.theater__section-title {
+  margin: 0 0 26px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font: 400 clamp(28px, 4vw, 42px)/1.1 var(--serif);
+  letter-spacing: -0.025em;
+}
+
+.index-video {
+  width: 100%;
+  max-height: 650px;
+  background: #171615;
+  object-fit: cover;
+}
+
+.index-repertory,
+.performances__list,
+.contacts-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.repertory-card,
+.performance {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.repertory-card:last-child,
+.performance:last-child,
+.contact-card:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.repertory-card__image,
+.performance__image {
+  flex: 0 0 144px;
+  width: 144px;
+  aspect-ratio: 3 / 4;
+  background: #ddd5c9;
+  object-fit: cover;
+  filter: saturate(0.82);
+}
+
+.repertory-card__body,
+.performance__body,
+.event-item__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.repertory-card__title,
+.performance__title,
+.afisha__event-title,
+.article-card__title,
+.poster-card__title {
+  margin: 0 0 8px;
+  font: 400 clamp(21px, 3vw, 30px)/1.15 var(--serif);
+}
+
+.repertory-card__subtitle,
+.performance__subtitle {
+  margin: 0 0 12px;
+  color: #49443f;
+  font-size: 16px;
+}
+
+.repertory-card__meta,
+.performance__meta {
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.repertory-card__meta strong,
+.performance__meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.index-events,
+.afisha__days {
+  display: flex;
+  flex-direction: column;
+}
+
+.index-events__day,
+.afisha__day {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.28fr) 1fr;
+  gap: 28px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.index-events__date {
+  margin: 0;
+  font: 400 20px/1.3 var(--serif);
+}
+
+.index-events__list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.event-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.event-item__image {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 80px;
+  background: #ddd5c9;
+  object-fit: cover;
+}
+
+.event-item__title {
+  margin: 0 0 2px;
+  font-family: var(--serif);
+  font-size: 18px;
+}
+
+.event-item__place,
+.event-item__time {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.event-item__aside {
+  margin-left: auto;
+  text-align: right;
+}
+
+.event-item__link,
+.poster-card__link,
+.afisha__buy,
+.contact-card__description a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.index-articles,
+.index-poster,
+.theater__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.article-card,
+.poster-card {
+  overflow: hidden;
+  background: #ece6dc;
+}
+
+.article-card__image,
+.poster-card__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #ddd5c9;
+  object-fit: cover;
+  filter: saturate(0.82);
+}
+
+.poster-card__image {
+  aspect-ratio: 3 / 4;
+}
+
+.article-card__body,
+.poster-card__body {
+  padding: 20px;
+}
+
+.article-card__title,
+.poster-card__title {
+  font-size: 22px;
+}
+
+.article-card__tags,
+.article-card__date,
+.poster-card__place,
+.poster-card__date {
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.afisha__filter,
+.performances__filter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.afisha__filter-label,
+.performances__filter-label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.afisha__select,
+.performances__select {
+  max-width: 100%;
+  padding: 8px 32px 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  color: var(--ink);
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.afisha__titles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0 0 16px;
+  padding: 0 0 24px;
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+}
+
+.afisha__titles-item {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.afisha__date-day {
+  font: 400 44px/1 var(--serif);
+  letter-spacing: -0.04em;
+}
+
+.afisha__date-month,
+.afisha__date-weekday {
+  margin-left: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.afisha__events {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.afisha__event {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 18px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.afisha__event:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.afisha__event-image-wrap {
+  width: 88px;
+  height: 120px;
+  overflow: hidden;
+  background: #ddd5c9;
+}
+
+.afisha__event-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 250ms ease;
+}
+
+.afisha__event:hover .afisha__event-image {
+  transform: scale(1.04);
+}
+
+.afisha__event-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.afisha__event-title {
+  margin-bottom: 0;
+}
+
+.afisha__event-meta {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.afisha__badge {
+  padding: 3px 8px;
+  color: #fff;
+  background: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.afisha__buy--disabled {
+  color: #aaa39a;
+  pointer-events: none;
+  text-decoration: none;
+}
+
+.contact-card {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.contact-card__title,
+.person__name {
+  margin: 0 0 8px;
+  font: 400 24px/1.2 var(--serif);
+}
+
+.contact-card__description {
+  max-width: 720px;
+  color: #49443f;
+  line-height: 1.7;
+}
+
+.contact-card__description p {
+  margin: 0 0 10px;
+}
+
+.contact-card__description p:last-child {
+  margin-bottom: 0;
+}
+
+.theater__hero {
+  width: 100%;
+  max-height: 560px;
+  margin-bottom: 32px;
+  object-fit: cover;
+  filter: saturate(0.82);
+}
+
+.theater__description {
+  max-width: 780px;
+  margin: 0 0 18px;
+  color: #49443f;
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.theater__section {
+  margin-top: 72px;
+}
+
+.theater__contacts {
+  max-width: 780px;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.theater__contact {
+  margin: 5px 0;
+  color: var(--muted);
+}
+
+.person {
+  min-width: 0;
+}
+
+.person__image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: #ddd5c9;
+  object-fit: cover;
+  filter: saturate(0.82);
+}
+
+.person__body {
+  padding-top: 14px;
+}
+
+.person__name {
+  font-size: 21px;
+}
+
+.person__role,
+.person__preview {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.person__role {
+  font-style: italic;
+}
+
+.person__preview {
+  color: #49443f;
+  line-height: 1.6;
+}
+
+.person--founder {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) 1fr;
+  gap: 28px;
+  max-width: 850px;
+}
+
+.theater__message,
+.index-page__message,
+.performances__message,
+.contacts-page__message,
+.afisha__message {
+  padding-block: 32px;
+  color: var(--muted);
+}
+
+.theater__message {
+  width: min(100% - 48px, 1120px);
+  margin: 0 auto;
+}
+
+.theater__message--error,
+.index-page__message--error,
+.performances__message--error,
+.contacts-page__message--error,
+.afisha__message--error {
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .site-header__inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding-block: 18px;
+  }
+
+  .site-header__nav {
+    gap: 4px 18px;
+  }
+
+  .site-header__link {
+    font-size: 11px;
+  }
+
+  .index-page,
+  .performances,
+  .afisha,
+  .contacts-page,
+  .theater {
+    padding-block: 40px 72px;
+  }
+
+  .index-events__day,
+  .afisha__day {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .site-header__inner,
+  .index-page,
+  .performances,
+  .afisha,
+  .contacts-page,
+  .theater {
+    width: calc(100% - 32px);
+  }
+
+  .repertory-card,
+  .performance {
+    gap: 16px;
+  }
+
+  .repertory-card__image,
+  .performance__image {
+    flex-basis: 96px;
+    width: 96px;
+  }
+
+  .repertory-card__subtitle,
+  .performance__subtitle {
+    font-size: 14px;
+  }
+
+  .event-item {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .event-item__aside {
+    width: calc(100% - 80px);
+    margin: -12px 0 0 80px;
+    text-align: left;
+  }
+
+  .afisha__event {
+    grid-template-columns: 68px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .afisha__event-image-wrap {
+    width: 68px;
+    height: 96px;
+  }
+
+  .person--founder {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .person--founder .person__image {
+    max-width: 240px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

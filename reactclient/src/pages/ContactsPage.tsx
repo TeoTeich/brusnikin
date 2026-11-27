@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import type { ContactsResponse, ContactItem } from "../interfaces";
-import "./ContactsPage.css";
 
 const API_BASE = "https://api.masterbrus.com/contacts";
 

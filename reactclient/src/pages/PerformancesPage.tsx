@@ -4,7 +4,6 @@ import type {
   PerformancesResponse, 
   PerformanceCategory,   
 } from "../interfaces"; 
-import "./PerformancesPage.css";
 
 const API_BASE = "https://api.masterbrus.com/performances";
 

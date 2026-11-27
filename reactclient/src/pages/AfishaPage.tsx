@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
 import type { Event, EventsResponse } from "../interfaces";
-import "./AfishaPage.css";
 
 const API_BASE = "https://api.masterbrus.com/schedule_performances";
 

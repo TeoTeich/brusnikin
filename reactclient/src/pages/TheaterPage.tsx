@@ -4,7 +4,6 @@ import type {
   Person,
   Section,
 } from "../interfaces";
-import "./TheaterPage.css";
 
 const API_BASE = "https://api.masterbrus.com/performance_team_members";
 

@@ -6,7 +6,6 @@ import type {
   PosterItem,
   Event,
 } from "../interfaces";
-import "./index.css";
 
 const API_BASE = "https://api.masterbrus.com/main";
 
