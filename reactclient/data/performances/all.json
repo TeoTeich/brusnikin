@@ -1,892 +1,309 @@
-[
-        {
-            "id": "avdotya",
-            "name": "Авдотья",
-            "title": "Премьера! Сказ-путешествие в стиле славянского буто",
-            "directors": [
-                "Анжелика Катышева"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/97/regular_preview_image-e7616a50dff5ba79f89db9f11889ac0f.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/97/thumb_preview_image-e7616a50dff5ba79f89db9f11889ac0f.jpg",
-            "upcoming_dates": [
-                "2026-12-10T19:00:00.000+03:00",
-                "2026-12-23T19:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "00447",
-            "name": "00447",
-            "title": "Премьера! Камерная документальная опера",
-            "directors": [
-                "Дмитрий Мульков"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/96/regular_preview_image-84bd0c062d6ec56fa52be475d46108e8.JPG",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/96/thumb_preview_image-84bd0c062d6ec56fa52be475d46108e8.JPG",
-            "upcoming_dates": [
-                "2026-12-16T20:00:00.000+03:00",
-                "2026-12-17T20:00:00.000+03:00",
-                "2027-01-14T20:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "bulkin",
-            "name": "Небесный почтальон Федя Булкин",
-            "title": "Записки из тетради. Спектакль по книге Александры Николаенко",
-            "directors": [
-                "Юрий Печенежский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/91/regular_preview_image-68f3f01f56f62cf97409b8ab613caaf9.JPG",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/91/thumb_preview_image-68f3f01f56f62cf97409b8ab613caaf9.JPG",
-            "upcoming_dates": [
-                "2026-12-03T19:00:00.000+03:00",
-                "2026-12-12T19:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "transsib",
-            "name": "Транссиб",
-            "title": "Истории и портреты из двухнедельной поездки студентов Школы-студии МХАТ в поезде Москва-Владивосток",
-            "directors": [
-                "Дмитрий Брусникин",
-                "Сергей Щедрин",
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/20/regular_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/20/thumb_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "mamleev",
-            "name": "Мамлеев",
-            "title": "Премьера психоделической оперы по рассказам Юрия Мамлеева",
-            "directors": null,
-            "image": "https://admin.masterbrus.com/storage/performance/80/regular_preview_image-c4a5c091efd9c93b776f235d28e28a3f.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/80/thumb_preview_image-c4a5c091efd9c93b776f235d28e28a3f.jpg",
-            "upcoming_dates": [
-                "2026-12-20T19:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "purga",
-            "name": "Черная пурга",
-            "title": "Премьера! Абсурдистский хоррор по пьесе Анастасии Букреевой",
-            "directors": [
-                "Сергей Щедрин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/93/regular_preview_image-da6201194addce6f7a26f6108b4490ef.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/93/thumb_preview_image-da6201194addce6f7a26f6108b4490ef.jpg",
-            "upcoming_dates": [
-                "2026-12-01T20:00:00.000+03:00",
-                "2026-12-02T20:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "grisha",
-            "name": "Гриша не свидетель ",
-            "title": "Спектакль о взрослении, возможности изменить себя и обрести собственный голос",
-            "directors": [
-                "Андрей Гордин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/90/regular_preview_image-265f90e4406e6f12c2105bb19d5522da.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/90/thumb_preview_image-265f90e4406e6f12c2105bb19d5522da.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "prostodursen2",
-            "name": "Простодурсен. Великий театр",
-            "title": "Новые приключений любимых героев в Приречной стране!",
-            "directors": [
-                "Михаил Плутахин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/82/regular_preview_image-fc372b8006b44a189da2b9c626ef7c50.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/82/thumb_preview_image-fc372b8006b44a189da2b9c626ef7c50.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "plotnik",
-            "name": "Плотник",
-            "title": "Премьера! Пластическая поэма-размышление о принятии и обретении себя от режиссера Алексея Мартынова",
-            "directors": [
-                "Алексей Мартынов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/86/regular_preview_image-15105b4e3eb2cdca22143d53ca0187d4.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/86/thumb_preview_image-15105b4e3eb2cdca22143d53ca0187d4.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "chapaev-i-pustota",
-            "name": "Чапаев и Пустота",
-            "title": "Постановка Максима Диденко по роману самого загадочного автора новой российской литературы",
-            "directors": [
-                "Максим Диденко"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/5/regular_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/5/thumb_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "onegin",
-            "name": "Онегин. Версия Ленский",
-            "title": "Премьера! Спектакль-концерт по великому роману в стихах",
-            "directors": [
-                "Михаил Мещеряков"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/94/regular_preview_image-24c8f512697927d2019b8dc018ecd240.JPG",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/94/thumb_preview_image-24c8f512697927d2019b8dc018ecd240.JPG",
-            "upcoming_dates": []
-        },
-        {
-            "id": "bigday",
-            "name": "БОЛЬШОЙ ДЕНЬ Мастерской Брусникина 2026",
-            "title": "Метаперформанс, Питчинг Мастерской Брусникина 2026 и концертная версия I акта спектакля «Чапаев и Пустота»",
-            "directors": null,
-            "image": "https://admin.masterbrus.com/storage/performance/95/regular_preview_image-b3af585852c1301baf940fda26d48e87.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/95/thumb_preview_image-b3af585852c1301baf940fda26d48e87.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "chelovek-iz-podolska-seryozha-ochen-tupoi",
-            "name": "Человек из подольска Серёжа очень тупой",
-            "title": "Психологическая инсталляция парадоксальной истории о современном человеке",
-            "directors": [
-                "Марина Брусникина"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/33/regular_preview_image-a3541c5372f9ce86de5ad47504252df8.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/33/thumb_preview_image-a3541c5372f9ce86de5ad47504252df8.jpg",
-            "upcoming_dates": [
-                "2026-12-14T19:00:00.000+03:00",
-                "2026-12-15T19:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "dyry",
-            "name": "Дыры",
-            "title": "Философская комедия о трудовых буднях человека, ощутившего себя частью безграничной Вселенной.",
-            "directors": [
-                "Алексей Мартынов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/67/regular_preview_image-669df5cc602ba4a881abf88b3302e9cc.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/67/thumb_preview_image-669df5cc602ba4a881abf88b3302e9cc.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "horosho-chto-ya-takoi",
-            "name": "Хорошо, что я такой",
-            "title": "Спектакль-концерт для больших детей и маленьких взрослых.",
-            "directors": [
-                "Андрей Гордин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/69/regular_preview_image-f9d431b54bd976b675895cc7f1577cd4.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/69/thumb_preview_image-f9d431b54bd976b675895cc7f1577cd4.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "natashina-mechta",
-            "name": "Наташина мечта",
-            "title": "Три девичьих монолога, две с половиной истории любви и крик души, не способной мириться с крушением мечты",
-            "directors": [
-                "Марина Брусникина"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/10/regular_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/10/thumb_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
-            "upcoming_dates": [
-                "2026-12-01T20:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "my-uzhe-zdes",
-            "name": "Мы уже здесь ",
-            "title": "Комедия о буднях сотрудников внеземного офиса",
-            "directors": [
-                "Саша Золотовицкий"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/79/regular_preview_image-f925b3de551bfd0ee485aa9a0155d57c.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/79/thumb_preview_image-f925b3de551bfd0ee485aa9a0155d57c.jpg",
-            "upcoming_dates": [
-                "2026-12-14T20:00:00.000+03:00"
-            ]
-        },
-        {
-            "id": "prostodursen",
-            "name": "Простодурсен",
-            "title": "Великое похищение реки",
-            "directors": [
-                "Михаил Плутахин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/77/regular_preview_image-d43741027ebffcf344422a50fd143a8e.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/77/thumb_preview_image-d43741027ebffcf344422a50fd143a8e.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "vera",
-            "name": "В.Е.Р.А.",
-            "title": "Поэтический вербатим",
-            "directors": [
-                "Сергей Карабань"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/50/regular_preview_image-0939863a6b47f866db215967670ae84a.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/50/thumb_preview_image-0939863a6b47f866db215967670ae84a.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "v-koltsah",
-            "name": "в кольцах",
-            "title": "Совместная работа «Практики» и Мастерской Брусникина по тексту одного из лидеров современного литературного процесса Евгении Некрасовой",
-            "directors": [
-                "Марина Брусникина"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/59/regular_preview_image-9c9e5729c27c02c555fdc16023aaacc2.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/59/thumb_preview_image-9c9e5729c27c02c555fdc16023aaacc2.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "bethoven",
-            "name": "Бетховен",
-            "title": "«Бетховен» — это повод понять, на что мы готовы ради своей девятой симфонии — величайшего, без преувеличения, подвига человеческого духа",
-            "directors": [
-                "Хуго Эрикссен"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/6/regular_preview_image-9011deba4166d4f056a3907d0bd641e1.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/6/thumb_preview_image-9011deba4166d4f056a3907d0bd641e1.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "dostoevskyday",
-            "name": "День съ Достоевскимъ",
-            "title": "Фестиваль-исследование творчества и биографии Фёдора Михайловича Достоевского к 205-летию писателя",
-            "directors": null,
-            "image": "https://admin.masterbrus.com/storage/performance/92/regular_preview_image-14d1913840da12e8a4e185f464b7ceb8.jpeg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/92/thumb_preview_image-14d1913840da12e8a4e185f464b7ceb8.jpeg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "kogti",
-            "name": "Когти в печень (никто не вечен)",
-            "title": "Комикс-фантасмагория по пьесе Юрия (страйк) Клавдиева",
-            "directors": [
-                "Сергей Карабань"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/89/regular_preview_image-a866e1187d5f12a4e21faad4c81bf381.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/89/thumb_preview_image-a866e1187d5f12a4e21faad4c81bf381.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "pitching2025",
-            "name": "Питчинг Мастерской Брусникина 2025",
-            "title": "Эскизы будущих премьер, читки, выставка и много хороших людей!",
-            "directors": [
-                "Анжелика Катышева",
-                "Мирослав Лашкевич",
-                "Светлана Шуйская",
-                "Сергей Щедрин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/88/regular_preview_image-88a87469487aae49acc4c33dac5f0343.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/88/thumb_preview_image-88a87469487aae49acc4c33dac5f0343.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "lena",
-            "name": "Ну здравствуй, Лена!",
-            "title": "Cовременная мистерия ",
-            "directors": [
-                "Михаил Мещеряков"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/71/regular_preview_image-bf127bb4df4cb1952b6526035c2574b3.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/71/thumb_preview_image-bf127bb4df4cb1952b6526035c2574b3.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "shoot-get-treasure-repeat",
-            "name": "СТРЕЛЯЙ / ЗАБИРАЙ СОКРОВИЩЕ / ПОВТОРЯЙ (SHOOT / GET TREASURE / REPEAT)",
-            "title": "Современный эпос о войне, любви, свободе, страхе и сострадании",
-            "directors": [
-                "Алексей Мартынов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/47/regular_preview_image-826c3a8fa59531b9bbae23f8145d2093.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/47/thumb_preview_image-826c3a8fa59531b9bbae23f8145d2093.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "norma",
-            "name": "Норма",
-            "title": "",
-            "directors": [
-                "Максим Диденко"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/53/regular_preview_image-ea6ca16023d4472109b722edad69fed8.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/53/thumb_preview_image-ea6ca16023d4472109b722edad69fed8.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "pogranichnoe-sostoyanie",
-            "name": "Пограничное состояние",
-            "title": "Vaba Lava (Эстония) и Мастерская Брусникина (Москва)",
-            "directors": [
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/54/regular_preview_image-fcbac06d1db71e74e83455c16e3e3d74.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/54/thumb_preview_image-fcbac06d1db71e74e83455c16e3e3d74.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "besynoch",
-            "name": "бесы. ночь",
-            "title": "«бесы. ночь» — новый подход к прочтению классики Ф.М. Достоевского",
-            "directors": [
-                "Михаил Мокеев"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/60/regular_preview_image-5dd821efa256a87bb06fdf10f90271a3.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/60/thumb_preview_image-5dd821efa256a87bb06fdf10f90271a3.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "svan",
-            "name": "Сван",
-            "title": "Возвращение поэмы-антиутопии по пьесе Андрея Родионова и Екатерины Троепольской.",
-            "directors": [
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/7/regular_preview_image-dadb3cf5389a46e2621dfccf19b5e363.JPG",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/7/thumb_preview_image-dadb3cf5389a46e2621dfccf19b5e363.JPG",
-            "upcoming_dates": []
-        },
-        {
-            "id": "asket",
-            "name": "Аскет",
-            "title": "Документальная опера композитора Николая Попова в постановке режиссера Юрия Квятковского",
-            "directors": [
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/63/regular_preview_image-ebcffee24a3062a10f31377dd1545d23.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/63/thumb_preview_image-ebcffee24a3062a10f31377dd1545d23.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "chernaya-kniga",
-            "name": "Чёрная книга Эстер",
-            "title": "Документальный пуримшпиль ",
-            "directors": null,
-            "image": "https://admin.masterbrus.com/storage/performance/58/regular_preview_image-5765ac6d4de4fcc15dc2587811714c55.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/58/thumb_preview_image-5765ac6d4de4fcc15dc2587811714c55.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "devushki-v-lubvi",
-            "name": "Девушки в любви",
-            "title": "История созависимых отношений, спектакль о тех, кто мечтает о любви, но любить не умеет",
-            "directors": [
-                "Алиса Кретова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/11/regular_preview_image-89745f42677f269207f740bdb2e99fb4.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/11/thumb_preview_image-89745f42677f269207f740bdb2e99fb4.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "mnojestvennoe-vremya-kliniki",
-            "name": "Множественное время клиники",
-            "title": "Лекция о современном искусстве как о способе изменить мир и найти в нем свое место",
-            "directors": [
-                "Андрей Буров"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/45/regular_preview_image-714ea348de21742fee32116c97c83be5.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/45/thumb_preview_image-714ea348de21742fee32116c97c83be5.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "sonm",
-            "name": "Сонм",
-            "title": "Моноспектакль Василия Буткевича о маньяке-убийце Чарльзе Мэнсоне",
-            "directors": [
-                "Семен Ступин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/18/regular_preview_image-137d0c52919da397c2abecff757dddd3.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/18/thumb_preview_image-137d0c52919da397c2abecff757dddd3.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "pravo-na-otdyh",
-            "name": "Право на отдых",
-            "title": "Музыкальный байопик об Александре Галиче",
-            "directors": [
-                "Сергей Карабань",
-                "Игорь Титов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/43/regular_preview_image-8dea9ee83e28c8518faeac14fcd51d27.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/43/thumb_preview_image-8dea9ee83e28c8518faeac14fcd51d27.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "10years",
-            "name": "10 лет Мастерской Брусникина",
-            "title": "Нам 10 лет! Большой спектакль-концерт Мастерской Брусникина!",
-            "directors": [
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/85/regular_preview_image-d62021b8f0a07eaff40abd8863b3a38b.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/85/thumb_preview_image-d62021b8f0a07eaff40abd8863b3a38b.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "chpr",
-            "name": "ЧПР",
-            "title": "Новый спектакль Юрия Квятковского и Анастасии Великородной о представителях исчезающих и недавно появившихся профессий",
-            "directors": [
-                "Юрий Квятковский",
-                "Анастасия Великородная"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/61/regular_preview_image-e3cb28ba9a34cc8f27b92eeee11a2b86.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/61/thumb_preview_image-e3cb28ba9a34cc8f27b92eeee11a2b86.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "t-35",
-            "name": "Т-35",
-            "title": "Панк-буффонада по пьесам Беккета и Мрожека с элементами постиронии*",
-            "directors": [
-                "Сергей Щедрин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/48/regular_preview_image-8f7dd825a02a9941be545740b8fea345.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/48/thumb_preview_image-8f7dd825a02a9941be545740b8fea345.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "krugifantazii",
-            "name": "Круги/Фантазии",
-            "title": "Психологический театр на подиуме",
-            "directors": [
-                "Никита Кобелев"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/70/regular_preview_image-006e5e99aa66df98bc56af0a1c393418.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/70/thumb_preview_image-006e5e99aa66df98bc56af0a1c393418.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "don-kihot-poslevkusie",
-            "name": "Дон Кихот. Послевкусие",
-            "title": "Путешествие по впечатлениям от романа Сервантеса",
-            "directors": [
-                "Евгений Ибрагимов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/9/regular_preview_image-9191026196ee648c88084775714c5aee.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/9/thumb_preview_image-9191026196ee648c88084775714c5aee.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "besy",
-            "name": "Бесы",
-            "title": "Путешествие по роману Достоевского — в совершенно буквальном смысле",
-            "directors": [
-                "Михаил Мокеев",
-                "Михаил Рахлин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/3/regular_preview_image-4ce8a06e070a61fc0ed95619df3a2bc6.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/3/thumb_preview_image-4ce8a06e070a61fc0ed95619df3a2bc6.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "voina-esche-ne-nachalas",
-            "name": "Война еще не началась ",
-            "title": "Свободолюбивый, пацифисткий и абсурдистский спектакль Семена Александровского по пьесе Михаила Дурненкова.",
-            "directors": [
-                "Семен Александровский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/32/regular_preview_image-b9c337c0ccebaf9695c2a39f4e32e518.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/32/thumb_preview_image-b9c337c0ccebaf9695c2a39f4e32e518.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "zanos",
-            "name": "Занос",
-            "title": "Сорокинская Россия — антиутопия с чеховскими мотивами",
-            "directors": [
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/52/regular_preview_image-12be1b4fbef7724dcc952059d7901300.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/52/thumb_preview_image-12be1b4fbef7724dcc952059d7901300.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "lorem-ipsum",
-            "name": "Пустой текст (lorem ipsum)",
-            "title": "Спектакль девяти режиссеров-брусникинцев по пьесе, написанной с помощью текстогенераторов",
-            "directors": [
-                "Андрей Гордин",
-                "Нина Гусева",
-                "Сергей Карабань",
-                "Эмилия Кивелевич",
-                "Алиса Кретова",
-                "Алексей Мартынов",
-                "Алина Насибуллина",
-                "Игорь Титов",
-                "Яна Гладких"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/57/regular_preview_image-82f6fc5ecb3849f4959da2f8976644ce.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/57/thumb_preview_image-82f6fc5ecb3849f4959da2f8976644ce.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "pushechnoe-myaso",
-            "name": "Пушечное мясо",
-            "title": "Спектакль по пьесе белорусского драматурга Павла Пряжко «Пушечное мясо»",
-            "directors": [
-                "Филипп Григорьян "
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/44/regular_preview_image-0268d136781035520019786e01af7a9d.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/44/thumb_preview_image-0268d136781035520019786e01af7a9d.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "by",
-            "name": "Бы",
-            "title": "Спектакль сослагательного наклонения",
-            "directors": [
-                "Дмитрий Соколов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/13/regular_preview_image-614a45ee69ab55e546617d80a1ce7d09.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/13/thumb_preview_image-614a45ee69ab55e546617d80a1ce7d09.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "chaika-oratoria",
-            "name": "Чайка. Оратория",
-            "title": "Спектакль студентов 4 курса Школы-студии МХАТ по пьесе Антона Чехова «Чайка»",
-            "directors": [
-                "Наталья Волошина"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/40/regular_preview_image-613d59e8fb57e484ee027d033ca8d8d2.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/40/thumb_preview_image-613d59e8fb57e484ee027d033ca8d8d2.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "shkola-dlya-durakov",
-            "name": "Школа для дураков",
-            "title": "Спектакль студентов 4 курса по роману Саши Соколова",
-            "directors": [
-                "Мария Зайкова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/42/regular_preview_image-924f3782576e9a80618c41971ca1ce2e.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/42/thumb_preview_image-924f3782576e9a80618c41971ca1ce2e.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "muraveynoebratstvo",
-            "name": "Муравейное братство",
-            "title": "Спектакль-прогулка про поиск главного, некой условной истины, которая может всех нас спасти в рамках фестиваля «Толстой». ",
-            "directors": [
-                "Алина Насибуллина"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/66/regular_preview_image-55a120c85aad59c09058f4858729796e.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/66/thumb_preview_image-55a120c85aad59c09058f4858729796e.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "kalki",
-            "name": "Калки",
-            "title": "Спектакль-путешествие в золотой век",
-            "directors": [
-                "Алёна Лазько"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/75/regular_preview_image-cd01ea2a25c91d250488caffa6a4c0b1.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/75/thumb_preview_image-cd01ea2a25c91d250488caffa6a4c0b1.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "les",
-            "name": "Лес",
-            "title": "Сценическое осмысление философского труда Владимира Бибихина «Лес», посвящённого материи",
-            "directors": [
-                "Дмитрий Мелкин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/12/regular_preview_image-47f00da6012cb6c16c896a72f59be167.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/12/thumb_preview_image-47f00da6012cb6c16c896a72f59be167.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "eto-tozhe-ya-verbatim",
-            "name": "Это тоже я. Вербатим",
-            "title": "Ученики школы-студии собрали реальные истории людей, которых они встречают на улицах, в кафе, поездах и магазинах",
-            "directors": [
-                "Дмитрий Брусникин",
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/4/regular_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/4/thumb_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "noch-novogodnyaya",
-            "name": "НОЧЬ / новогодняя вечеринка Мастерской Брусникина",
-            "title": "Фестиваль длиной в вечер, в котором соединяются перформанс, музыка и современное искусство",
-            "directors": null,
-            "image": "https://admin.masterbrus.com/storage/performance/74/regular_preview_image-72e99bf5af0af96306e77e161f6a9ba0.jpeg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/74/thumb_preview_image-72e99bf5af0af96306e77e161f6a9ba0.jpeg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "ielena",
-            "name": "Йелэна",
-            "title": "Экзистенциальная провокация и говорящая скульптура",
-            "directors": [
-                "Федор Павлов-Андреевич"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/17/regular_preview_image-75c3005e96ceedf589b5536e1bc9c1d6.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/17/thumb_preview_image-75c3005e96ceedf589b5536e1bc9c1d6.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "drugoi",
-            "name": "Другой",
-            "title": "Cпектакль о поэзии момента и поэзии встречи",
-            "directors": [
-                "Александр Андрияшкин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/16/regular_preview_image-f4f026326497a37c76cd75d44b8988e3.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/16/thumb_preview_image-f4f026326497a37c76cd75d44b8988e3.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "natsiya",
-            "name": "Нация",
-            "title": "Документальное свидетельство российской жизни",
-            "directors": [
-                "Дмитрий Брусникин",
-                "Юрий Квятковский",
-                "Андрей Стадников",
-                "Ольга Привольнова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/30/regular_preview_image-1dbcf5b2339cf1307aae207584545773.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/30/thumb_preview_image-1dbcf5b2339cf1307aae207584545773.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "do-i-posle",
-            "name": "До и после",
-            "title": "Документальный проект о людях, посвятивших свою жизнь театру",
-            "directors": [
-                "Дмитрий Брусникин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/29/regular_preview_image-bb90070a468ca91c0c07bd96a3afde43.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/29/thumb_preview_image-bb90070a468ca91c0c07bd96a3afde43.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "istorii-ob-istorii-rurikovichi",
-            "name": "Истории об истории. Рюриковичи",
-            "title": "Захватывающие рассказы об истоках Российского государства",
-            "directors": [
-                "Елена Новикова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/14/regular_preview_image-e6547d9d68b959ca3b5c554836b02a31.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/14/thumb_preview_image-e6547d9d68b959ca3b5c554836b02a31.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "konarmiya",
-            "name": "Конармия",
-            "title": "Книга Исаака Бабеля о гражданской войне, пересказанная языком тела и музыки",
-            "directors": [
-                "Максим Диденко"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/1/regular_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/1/thumb_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "vykluchatel",
-            "name": "Выключатель",
-            "title": "Мастерская Брусникина осваивает новую драму",
-            "directors": [
-                "Дмитрий Брусникин",
-                "Михаил Мокеев"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/23/regular_preview_image-148743af7dc8b53224a6735cd0a068ff.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/23/thumb_preview_image-148743af7dc8b53224a6735cd0a068ff.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "prestuplenie-i-nakazanie",
-            "name": "Преступление и наказание",
-            "title": "Младшие «брусникинцы» исследуют Достоевского",
-            "directors": [
-                "Алексей Розин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/21/regular_preview_image-0a982c968f29cc1d7cb4364d5fdee8c0.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/21/thumb_preview_image-0a982c968f29cc1d7cb4364d5fdee8c0.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "nakazanie-i-prestuplenie",
-            "name": "Наказание и преступление",
-            "title": "Младшие «брусникинцы» исследуют Достоевского",
-            "directors": [
-                "Михаил Мокеев",
-                "Сергей Карабань",
-                "Михаил Плутахин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/26/regular_preview_image-65b0164eae274805f8d335e0ff245f7f.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/26/thumb_preview_image-65b0164eae274805f8d335e0ff245f7f.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "viy",
-            "name": "Вий",
-            "title": "Моноспектакль-сторителлинг по мотивам самого страшного мистического рассказа Гоголя в Санкт-Петербурге!",
-            "directors": [
-                "Даниил Газизуллин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/83/regular_preview_image-155d9146f54d689b9df5018cd4415b3e.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/83/thumb_preview_image-155d9146f54d689b9df5018cd4415b3e.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "shshshshsh",
-            "name": "Шшшшшь",
-            "title": "Музыкальный спектакль-путешествие для детей, на который не пускают взрослых",
-            "directors": [
-                "Анастасия Великородная"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/19/regular_preview_image-405f14eb048aaad33eb3c42c90862ecd.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/19/thumb_preview_image-405f14eb048aaad33eb3c42c90862ecd.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "perevorot",
-            "name": "Переворот",
-            "title": "Соц-арт концерт по мотивам текстов Дмитрия Пригова",
-            "directors": [
-                "Юрий Муравицкий"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/25/regular_preview_image-83a1949031e44b997963f9ceb41226c8.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/25/thumb_preview_image-83a1949031e44b997963f9ceb41226c8.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "iphuck",
-            "name": "Ай Фак. Трагедия",
-            "title": "Спектакль Константина Богомолова и Мастерской Брусникина по мотивам романа Виктора Пелевина iPhuck 10",
-            "directors": [
-                "Константин Богомолов"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/38/regular_preview_image-6937f673fe6981cbc03ebd65fdbb62b3.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/38/thumb_preview_image-6937f673fe6981cbc03ebd65fdbb62b3.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "istorii-ob-istorii-revolutsiya",
-            "name": "Истории об истории. Революция",
-            "title": "Спектакль о кровавых и поворотных событиях начала ХХ века",
-            "directors": [
-                "Елена Новикова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/22/regular_preview_image-724cc932da9758847bb51692a4e176d5.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/22/thumb_preview_image-724cc932da9758847bb51692a4e176d5.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "10-dnei-kotorye-potryasli-mir",
-            "name": "10 дней, которые потрясли мир",
-            "title": "Спектакль-благодарность Юрию Петровичу Любимову",
-            "directors": [
-                "Максим Диденко"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/8/regular_preview_image-8d9e57a226cd1ae71cd466a412144506.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/8/thumb_preview_image-8d9e57a226cd1ae71cd466a412144506.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "presledovatel",
-            "name": "Преследователь",
-            "title": "Спектакль-переживание о таланте и предназначении по мотивам рассказа Хулио Кортасара",
-            "directors": [
-                "Алексей Золотовицкий"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/15/regular_preview_image-248c5a34f1efbca02cfc2a7f8014ce74.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/15/thumb_preview_image-248c5a34f1efbca02cfc2a7f8014ce74.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "soobschestvo",
-            "name": "Сообщество",
-            "title": "Спектакль-энциклопедия по ключевым фигурам эпохи русского авангарда",
-            "directors": [
-                "Алиса Кретова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/28/regular_preview_image-956ef4d191f4989c14171cdbf8bd2668.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/28/thumb_preview_image-956ef4d191f4989c14171cdbf8bd2668.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "son-smeshnogo-cheloveka",
-            "name": "Сон смешного человека",
-            "title": "Терапевтический сеанс со Смешным Человеком. ",
-            "directors": [
-                "Сергей Щедрин",
-                "Анастасия Великородная"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/49/regular_preview_image-a4d9172125c12557ed5b8388a2c3ecf1.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/49/thumb_preview_image-a4d9172125c12557ed5b8388a2c3ecf1.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "vtoroe-videnie",
-            "name": "Второе видение",
-            "title": "Фантазии на тему картин Натальи Гончаровой и Михаила Ларионова",
-            "directors": [
-                "Максим Диденко",
-                "Юрий Квятковский"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/24/regular_preview_image-0f9c47a7db22e37001825091929a73ec.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/24/thumb_preview_image-0f9c47a7db22e37001825091929a73ec.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "ne-pro-eto",
-            "name": "Не про это",
-            "title": "Фантазия-факт в 12 картинах. Стихи, поэмы, письма, дневники, статьи",
-            "directors": [
-                "Дмитрий Мелкин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/31/regular_preview_image-4aa018c1fbe0f7d47d7dbae019496c5b.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/31/thumb_preview_image-4aa018c1fbe0f7d47d7dbae019496c5b.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "yanebousskazat",
-            "name": "#ЯНеБоюсьСказать",
-            "title": "Хореографические этюды студентов 4 курса Школы-студии МХАТ",
-            "directors": [
-                "Алла Сигалова"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/35/regular_preview_image-24163020abdfa0b011e2566b105da516.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/35/thumb_preview_image-24163020abdfa0b011e2566b105da516.jpg",
-            "upcoming_dates": []
-        },
-        {
-            "id": "pitching",
-            "name": "Питчинг Мастерской Брусникина",
-            "title": "Эскизы будущих премьер, читки, выставка, и много хороших людей!",
-            "directors": [
-                "Алексей Мартынов",
-                "Михаил Мещеряков",
-                "Андрей Гордин",
-                "Дмитрий Мульков",
-                "Саша Пронькин",
-                "Илья Зайцев"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/76/regular_preview_image-615080f2dc186cc07cd06defdc72e906.png",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/76/thumb_preview_image-615080f2dc186cc07cd06defdc72e906.png",
-            "upcoming_dates": []
-        },
-        {
-            "id": "kulminatsia-2018",
-            "name": "Кульминация 2018",
-            "title": "Этюды по пьесам победителей конкурса современной драматургии «Кульминация»",
-            "directors": [
-                "Марина Брусникина",
-                "Сергей Щедрин"
-            ],
-            "image": "https://admin.masterbrus.com/storage/performance/46/regular_preview_image-658ad49d0103430579bb2d43a14fd665.jpg",
-            "image_thumb": "https://admin.masterbrus.com/storage/performance/46/thumb_preview_image-658ad49d0103430579bb2d43a14fd665.jpg",
-            "upcoming_dates": []
+{
+  "video": "https://admin.masterbrus.com/storage/setting/1/video-23a992598674d54816b05d50d00cf755.mp4",
+  "image": null,
+  "repertory": [
+    {
+      "id": "avdotya",
+      "name": "Авдотья",
+      "title": "Премьера! Сказ-путешествие в стиле славянского буто",
+      "directors": [
+        "Анжелика Катышева"
+      ],
+      "image": "https://admin.masterbrus.com/storage/performance/97/regular_preview_image-e7616a50dff5ba79f89db9f11889ac0f.jpg",
+      "image_thumb": "https://admin.masterbrus.com/storage/performance/97/thumb_preview_image-e7616a50dff5ba79f89db9f11889ac0f.jpg",
+      "upcoming_dates": [
+        "2026-12-10T19:00:00.000+03:00",
+        "2026-12-23T19:00:00.000+03:00"
+      ]
+    },
+    ...
+  ],
+  "articles": [
+    {
+      "id": "u-nas-premera-ielena",
+      "title": "У нас премьера: «Йелэна»",
+      "tags": [
+        {
+          "title": "театр",
+          "slug": "teatr"
+        },
+        {
+          "title": "премьера ",
+          "slug": "premiera"
         }
-    ]
+      ],
+      "image": "https://admin.masterbrus.com/storage/article/7/small_image-78bec9bbb778af6c19e64d739298af53.jpg",
+      "image_thumb": "https://admin.masterbrus.com/storage/article/7/thumb_image-78bec9bbb778af6c19e64d739298af53.jpg",
+      "published_at": "2018-05-17T10:49:00.000+03:00"
+    },
+   ...
+  ],
+  "poster": [
+    {
+      "id": "grisha",
+      "release_date": "2026-11-25",
+      "place": "Театр Практика, Большой Козихинский пер., 30",
+      "name": "Гриша не свидетель ",
+      "image": "https://admin.masterbrus.com/storage/performance/90/regular_preview_image-265f90e4406e6f12c2105bb19d5522da.jpg",
+      "image_thumb": "https://admin.masterbrus.com/storage/performance/90/thumb_preview_image-265f90e4406e6f12c2105bb19d5522da.jpg",
+      "url": "https://tickets.mos.ru/widget/wv2/ticket-selection?eventId=94917&performanceId=60175593&agentId=museum254&system_name=praktika",
+      "code": null,
+      "intickets_code": "",
+      "edinoepole": false
+    },
+    {
+      "id": "purga",
+      "release_date": "2026-12-01",
+      "place": "Театр Практика, Большой Козихинский пер., 30",
+      "name": "Черная пурга",
+      "image": "https://admin.masterbrus.com/storage/performance/93/regular_preview_image-da6201194addce6f7a26f6108b4490ef.jpg",
+      "image_thumb": "https://admin.masterbrus.com/storage/performance/93/thumb_preview_image-da6201194addce6f7a26f6108b4490ef.jpg",
+      "url": "https://tickets.mos.ru/widget/wv2/ticket-selection?eventId=119030&performanceId=61742618&agentId=museum254_notmos&system_name=praktika",
+      "code": null,
+      "intickets_code": "",
+      "edinoepole": false
+    },
+    ...
+  ],
+  "events": {
+    "2018-01-17": [
+      {
+        "id": "konarmiya",
+        "release_date": "2018-01-17",
+        "place": "ШДИ, Сцена на Новослободской ",
+        "name": "Конармия",
+        "time": "19:00",
+        "image": "https://admin.masterbrus.com/storage/performance/1/regular_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/1/thumb_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "url": "https://tickets.meyerhold.ru/tickets.php?event=5723",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-17": [
+      {
+        "id": "chapaev-i-pustota",
+        "release_date": "2018-04-17",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Чапаев и Пустота",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/5/regular_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/5/thumb_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-18": [
+      {
+        "id": "chapaev-i-pustota",
+        "release_date": "2018-04-18",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Чапаев и Пустота",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/5/regular_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/5/thumb_preview_image-39957a146cea44aa2d4e5e38d6ebc002.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-20": [
+      {
+        "id": "natashina-mechta",
+        "release_date": "2018-04-20",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Наташина мечта",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/10/regular_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/10/thumb_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-21": [
+      {
+        "id": "eto-tozhe-ya-verbatim",
+        "release_date": "2018-04-21",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Это тоже я. Вербатим",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/4/regular_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/4/thumb_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-22": [
+      {
+        "id": "eto-tozhe-ya-verbatim",
+        "release_date": "2018-04-22",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Это тоже я. Вербатим",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/4/regular_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/4/thumb_preview_image-fd03601d471f3400b13ecd1143aa5b4b.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-25": [
+      {
+        "id": "by",
+        "release_date": "2018-04-25",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Бы",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/13/regular_preview_image-614a45ee69ab55e546617d80a1ce7d09.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/13/thumb_preview_image-614a45ee69ab55e546617d80a1ce7d09.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-04-28": [
+      {
+        "id": "presledovatel",
+        "release_date": "2018-04-28",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Преследователь",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/15/regular_preview_image-248c5a34f1efbca02cfc2a7f8014ce74.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/15/thumb_preview_image-248c5a34f1efbca02cfc2a7f8014ce74.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-03": [
+      {
+        "id": "konarmiya",
+        "release_date": "2018-05-03",
+        "place": "ШДИ, Сцена на Новослободской ",
+        "name": "Конармия",
+        "time": "19:00",
+        "image": "https://admin.masterbrus.com/storage/performance/1/regular_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/1/thumb_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "url": "https://tickets.meyerhold.ru/tickets.php?event=4338",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-04": [
+      {
+        "id": "konarmiya",
+        "release_date": "2018-05-04",
+        "place": "ШДИ, Сцена на Новослободской ",
+        "name": "Конармия",
+        "time": "19:00",
+        "image": "https://admin.masterbrus.com/storage/performance/1/regular_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/1/thumb_preview_image-d62ed1773a956512f6053b81f5f057d5.jpg",
+        "url": "https://tickets.meyerhold.ru/tickets.php?event=4339",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-05": [
+      {
+        "id": "devushki-v-lubvi",
+        "release_date": "2018-05-05",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Девушки в любви",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/11/regular_preview_image-89745f42677f269207f740bdb2e99fb4.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/11/thumb_preview_image-89745f42677f269207f740bdb2e99fb4.jpg",
+        "url": "https://ponominalu.ru/event/devushki-v-lyubvi",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-06": [
+      {
+        "id": "natashina-mechta",
+        "release_date": "2018-05-06",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Наташина мечта",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/10/regular_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/10/thumb_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-07": [
+      {
+        "id": "nakazanie-i-prestuplenie",
+        "release_date": "2018-05-07",
+        "place": "Боярские палаты",
+        "name": "Наказание и преступление",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/26/regular_preview_image-65b0164eae274805f8d335e0ff245f7f.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/26/thumb_preview_image-65b0164eae274805f8d335e0ff245f7f.jpg",
+        "url": "http://bigbilet.ru/event/buy?id=627EAF63AB2C74D5E0504B5E01F54557",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-08": [
+      {
+        "id": "transsib",
+        "release_date": "2018-05-08",
+        "place": "Учебная сцена Школы-студии МХАТ",
+        "name": "Транссиб",
+        "time": "19:00",
+        "image": "https://admin.masterbrus.com/storage/performance/20/regular_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/20/thumb_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
+        "url": "http://mhatschool.theatre.ru/theatre/tickets/",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    "2018-05-11": [
+      {
+        "id": "transsib",
+        "release_date": "2018-05-11",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Транссиб",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/20/regular_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/20/thumb_preview_image-35f7b3079ea14c2e5024fb4866026e48.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      },
+      {
+        "id": "natashina-mechta",
+        "release_date": "2018-05-11",
+        "place": "Театр Практика, Большой Козихинский пер., 30",
+        "name": "Наташина мечта",
+        "time": "20:00",
+        "image": "https://admin.masterbrus.com/storage/performance/10/regular_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "image_thumb": "https://admin.masterbrus.com/storage/performance/10/thumb_preview_image-2fc8328543ddba734a7dd771832c686a.jpg",
+        "url": "",
+        "code": null,
+        "intickets_code": null,
+        "edinoepole": false
+      }
+    ],
+    ...
+  }
+}
