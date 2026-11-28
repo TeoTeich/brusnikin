@@ -245,7 +245,12 @@ export {};
   function apply(): void {
     logoSvgTopLeft.apply(progress);
     logoSvgBottomRight.apply(progress);
-  }
+
+    // Сообщаем наружу текущий прогресс (0..1)
+    window.dispatchEvent(
+      new CustomEvent("scroll-logo:progress", { detail: { progress } }),
+  );
+}
 
   function scheduleApply(): void {
     if (raf !== null) return;
