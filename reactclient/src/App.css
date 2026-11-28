@@ -933,9 +933,13 @@ select:focus-visible {
   color: var(--accent);
 }
 
-.contacts-page {
-  padding-left: 40px; 
-  padding-right: 40px; 
+.index-page, 
+.performances,
+.afisha,
+.contacts-page,
+.theater {
+  width: min(100% - 48px, 1120px);
+  margin-inline: auto;
 }
 
 @media (max-width: 720px) {
