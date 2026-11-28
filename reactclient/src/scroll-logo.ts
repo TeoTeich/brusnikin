@@ -9,6 +9,9 @@ declare global {
     __scrollLogoInited?: boolean;
     ScrollLogo?: {
       setHome: (url: string) => void;
+      setLocked: (value: boolean) => void;
+      jumpToEnd: () => void;
+      jumpToStart: () => void;
       refresh: () => void;
       destroy: () => void;
     };
@@ -79,7 +82,7 @@ export {};
       pointer-events: auto;
       transform-origin: center center;
       will-change: transform, left, top;
-      transition: transform 0.08s linear;
+      transition: none;
       display: block;
     }
     .logo path, .logo polygon { fill: currentColor; }
@@ -316,16 +319,29 @@ export {};
 
   // Публичный API
   window.ScrollLogo = {
-    setHome(url: string): void {
-      HOME_URL = url;
-    },
-    refresh: scheduleApply,
-    destroy(): void {
-      setLock(false);
-      if (raf !== null) window.cancelAnimationFrame(raf);
-      host.remove();
-      window.__scrollLogoInited = false;
-      delete window.ScrollLogo;
-    },
-  };
+  setHome(url: string): void {
+    HOME_URL = url;
+  },
+  setLocked(value: boolean): void {
+    setLock(value);
+  },
+  jumpToEnd(): void {
+    progress = 1;
+    setLock(false);
+    scheduleApply();
+  },
+  jumpToStart(): void {
+    progress = 0;
+    setLock(true);
+    scheduleApply();
+  },
+  refresh: scheduleApply,
+  destroy(): void {
+    setLock(false);
+    if (raf !== null) window.cancelAnimationFrame(raf);
+    host.remove();
+    window.__scrollLogoInited = false;
+    delete window.ScrollLogo;
+  },
+};
 })();
