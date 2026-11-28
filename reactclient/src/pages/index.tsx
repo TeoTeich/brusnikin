@@ -103,10 +103,13 @@ export default function IndexPage() {
           {/* авдотья */}
           <section className="index-section index-section__avdotya">
             <div className="image-container">
-              <img
+              <video
                 className="logo-img"
-                src="../images/6c1b3d3b1a21da55f3c4176afcf743d81ed21f3f.png"
-                alt="Авдотья"
+                src="../images/avdosya log.mp4"
+                autoPlay
+                muted
+                loop
+                playsInline
                 style={{
                   opacity: logoProgress,
                   transition: "opacity 0.08s linear",
