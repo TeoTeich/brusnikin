@@ -1,0 +1,89 @@
+.afisha__select {
+  max-width: 100%;
+  padding: 8px 26px 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  color: var(--ink);
+  background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7' fill='none' stroke='%2324211f' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='1 1 6 6 11 1'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 2px center;
+  background-size: 12px 7px;
+  font: inherit;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  transition: border-color 160ms ease;
+  text-align: center;
+  text-align-last: center; /* для выпадающего списка в Chrome/Firefox */
+  padding-left: 26px;      
+}
+
+.afisha__filter {
+  position: relative;
+}
+
+.afisha__month-options {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 100%;
+  max-height: 260px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px 0;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  list-style: none;
+  white-space: nowrap;
+}
+
+.afisha__month-option {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.afisha__month-option:hover,
+.afisha__month-option[data-active="true"] {
+  color: var(--paper);
+  background-color: var(--accent);
+}
+
+.afisha__select:hover {
+  border-bottom-color: var(--accent);
+}
+
+.afisha__select:focus {
+  outline: none;
+  border-bottom-color: var(--accent);
+}
+
+.afisha__select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.afisha__select::-ms-expand {
+  display: none;
+}
+
+.afisha__controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.afisha__controls .afisha__filter {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+}
+
+.afisha__controls .afisha__titles {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
