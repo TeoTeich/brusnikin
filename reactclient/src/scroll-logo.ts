@@ -66,7 +66,7 @@ export {};
       position: fixed;
       inset: 0;
       pointer-events: none;
-      color: ${LOGO_COLOR};
+      color: var(--ink, ${LOGO_COLOR});
       font-size: 0;
     }
     .logo {
@@ -83,7 +83,6 @@ export {};
       display: block;
     }
     .logo path, .logo polygon { fill: currentColor; }
-    .logo:focus { outline: 2px solid #4c8bf5; outline-offset: 6px; border-radius: 6px; }
   `;
   root.appendChild(style);
 
