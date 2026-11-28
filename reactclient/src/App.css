@@ -933,6 +933,11 @@ select:focus-visible {
   color: var(--accent);
 }
 
+.contacts-page {
+  padding-left: 40px; 
+  padding-right: 40px; 
+}
+
 @media (max-width: 720px) {
   .index-page,
   .performances,
