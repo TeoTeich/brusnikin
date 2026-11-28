@@ -6,8 +6,16 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Helvetica Neue Cyr';
+  src: url('./assets/fonts/helveticaneuecyr-bold.ttf') format('truetype'); 
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  font-family: "Druk Wide Cy";
+  font-family: "Helvetica Neue Cyr";
   color: #e0cfac;
   background: #020202;
   font-synthesis: none;
@@ -168,22 +176,22 @@ select:focus-visible {
   width: 100%;     
 } 
 
-.index-section__heading,
-.theater__section-title {
-  margin: 0 0 26px;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
-  font: 400 clamp(28px, 4vw, 42px)/1.1 var(--serif);
-  letter-spacing: -0.025em;
-}
-
-.home-calendar__title {
+.index-section__heading{ 
+  padding-top: 20px;
   margin: 0 0 36px;
   color: var(--ink);
   font: 800 clamp(42px, 7vw, 72px)/1 var(--serif);
   letter-spacing: -0.07em;
   text-align: center;
   text-transform: uppercase; 
+}
+
+.theater__section-title {
+  margin: 0 0 26px; 
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  font: 400 clamp(28px, 4vw, 42px)/1.1 var(--serif);
+  letter-spacing: -0.025em;
 }
 
 .home-calendar__month-nav {
@@ -282,34 +290,12 @@ select:focus-visible {
   -webkit-text-stroke: 0;
 }
 
-.home-calendar__footer {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding-top: 32px; 
-  gap: 20px; 
-}
-
-.home-calendar__footer a {
-  color: var(--ink);
-  font-size: 13px;
-  text-decoration: none;
-  text-transform: uppercase;
-}
-
-.home-calendar__footer a:hover {
-  text-decoration: underline;
-  text-decoration-color: var(--accent);
-  text-underline-offset: 4px;
-}
-
 .home-calendar__wordmark {
   position: absolute;
   right: 0;
   bottom: 0;
-  border-top: 5px solid #080706;
-  color: #080706;
+  border-top: 5px solid var(--paper);
+  color: var(--paper);
   font-size: clamp(15px, 2vw, 24px);
   font-weight: 900;
   letter-spacing: -0.06em;
@@ -374,7 +360,7 @@ select:focus-visible {
   width: 100%;
   max-height: 220px;
   aspect-ratio: 3 / 4;
-  background: #ddd5c9;
+  background: var(--ink);
   object-fit: cover;
 }
 
@@ -405,6 +391,28 @@ select:focus-visible {
   flex-direction: column;
 }
 
+.index-section__footer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 32px; 
+  gap: 20px; 
+}
+
+.index-section__footer a {
+  color: var(--ink);
+  font-size: 13px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.index-section__footer a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
 .repertory-card,
 .performance {
   display: flex;
@@ -412,6 +420,11 @@ select:focus-visible {
   align-items: flex-start;
   padding: 24px 0;
   border-top: 1px solid var(--line);
+}
+
+.repertory-card--reverse,
+.performance--reverse {
+  flex-direction: row-reverse;
 }
 
 .repertory-card:last-child,
@@ -422,10 +435,10 @@ select:focus-visible {
 
 .repertory-card__image,
 .performance__image {
-  flex: 0 0 144px;
-  width: 144px;
+  height: 400px; 
+  width: 600px;
   aspect-ratio: 3 / 4;
-  background: #ddd5c9;
+  background: var(--ink);
   object-fit: cover;
   filter: saturate(0.82);
 }
@@ -447,7 +460,7 @@ select:focus-visible {
 .repertory-card__subtitle,
 .performance__subtitle {
   margin: 0 0 12px;
-  color: #49443f;
+  color: var(--ink);
   font-size: 16px;
 }
 
@@ -499,7 +512,7 @@ select:focus-visible {
 .article-card__image {
   width: 100%;
   aspect-ratio: 4 / 3;
-  background: #ffffff;
+  background: var(--ink);
   object-fit: cover;
   filter: saturate(0.82);
 }
@@ -649,7 +662,7 @@ select:focus-visible {
 
 .afisha__badge {
   padding: 3px 8px;
-  color: #fff;
+  color: var(--ink);
   background: var(--accent);
   font-size: 10px;
   letter-spacing: 0.1em;
@@ -657,7 +670,7 @@ select:focus-visible {
 }
 
 .afisha__buy--disabled {
-  color: #aaa39a;
+  color: var(--ink);
   pointer-events: none;
   text-decoration: none;
 }
@@ -675,7 +688,7 @@ select:focus-visible {
 
 .contact-card__description {
   max-width: 720px;
-  color: #49443f;
+  color: var(--ink);
   line-height: 1.7;
 }
 
@@ -698,7 +711,7 @@ select:focus-visible {
 .theater__description {
   max-width: 780px;
   margin: 0 0 18px;
-  color: #49443f;
+  color: var(--ink);
   font-size: 17px;
   line-height: 1.75;
 }
@@ -726,7 +739,7 @@ select:focus-visible {
 .person__image {
   width: 100%;
   aspect-ratio: 3 / 4;
-  background: #cbcbcb;
+  background: var(--ink);
   object-fit: cover;
   filter: saturate(0.82);
 }
@@ -751,7 +764,7 @@ select:focus-visible {
 }
 
 .person__preview {
-  color: #595959;
+  color: var(--ink);
   line-height: 1.6;
 }
 

@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import type {
   ITheatreResponse,
   RepertoryItem,
-  PosterItem,
   EventPreview,
 } from "../interfaces";
 
@@ -102,7 +101,7 @@ export default function IndexPage() {
           {Object.keys(data.events).length > 0 && (
             <section className="index-section">
               <div className="home-calendar">
-                <h2 className="home-calendar__title">Афиша</h2>
+                <h2 className="index-section__heading">Афиша</h2>
 
                 <div className="home-calendar__month-nav">
                   <button
@@ -196,7 +195,7 @@ export default function IndexPage() {
                   )}
                 </div>
 
-                <div className="home-calendar__footer">
+                <div className="index-section__footer">
                    <svg 
                       width="400px"    
                       height="10px"    
@@ -296,12 +295,29 @@ export default function IndexPage() {
             <section className="index-section">
               <h2 className="index-section__heading">Репертуар</h2>
               <div className="index-repertory">
-                {data.repertory.map((p) => (
-                  <RepertoryCard key={p.id} item={p} />
+                {data.repertory.map((p, index) => (
+                  <RepertoryCard key={p.id} item={p} index={index} />
                 ))}
               </div> 
               
-              <Link to="/performances">Весь репертуар →</Link>
+              <div className="index-section__footer">
+                <svg 
+                      width="400px"    
+                      height="10px"    
+                      viewBox="0 0 400 10" 
+                      fill="none" 
+                      stroke="transparent" 
+                      stroke-width="1" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                    >
+                      <line x1="0" y1="5" x2="400" y2="5"></line>
+                      
+                      <polyline points="388 1.5 400 5 388 8.5"></polyline>
+                    </svg>
+                    <Link to="/performances">Весь репертуар</Link>
+                   
+              </div>
             </section>
           )}
 
@@ -312,10 +328,11 @@ export default function IndexPage() {
 }
 
 /* ---------- КАРТОЧКА РЕПЕРТУАРА ---------- */
+function RepertoryCard({ item, index }: { item: RepertoryItem; index: number }) {
+  const isReversed = index % 2 === 1;
 
-function RepertoryCard({ item }: { item: RepertoryItem }) {
   return (
-    <article className="repertory-card">
+    <article className={`repertory-card${isReversed ? " repertory-card--reverse" : ""}`}>
       <img
         className="repertory-card__image"
         src={item.image}
