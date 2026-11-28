@@ -1262,11 +1262,16 @@ select:focus-visible {
   gap: 24px;
 }
 
+.pitching-festival-card {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc((100% - 24px) / 2);
+}
+
 .pitching-festival-card img {
   width: 100%;
   height: clamp(150px, 20vw, 230px);
   object-fit: cover;
-  filter: grayscale(0.75);
 }
 
 .pitching-festival-card:nth-child(2) img {

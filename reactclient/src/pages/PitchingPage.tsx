@@ -2,8 +2,16 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Performance, Person, TheaterData } from "../interfaces";
 
-const festivalYears = [2024, 2025, 2026];
+const festivalYears = [2024, 2025];
 const performanceIds = ["avdotya", "00447", "plotnik", "grisha", "purga"];
+const festivalImages: Partial<Record<number, string>> = {
+  2024: "https://admin.masterbrus.com/storage/performance/76/regular_detail_image-615080f2dc186cc07cd06defdc72e906.png",
+  2025: "https://admin.masterbrus.com/storage/performance/88/regular_detail_image-88a87469487aae49acc4c33dac5f0343.png",
+};
+const festivalHrefs: Partial<Record<number, string>> = {
+  2024: "./performances/pitching",
+  2025: "./performances/pitching2025",
+};
 
 export default function PitchingPage() {
   const [selectedYear, setSelectedYear] = useState(2025); 
@@ -143,6 +151,7 @@ export default function PitchingPage() {
       </section>
 
       <section className="pitching-festival">
+        <h2 className="pitching-section-title">История фестиваля</h2>
         <div className="pitching-timeline" aria-label="Годы фестиваля">
           {festivalYears.map((year) => (
             <button
@@ -157,10 +166,13 @@ export default function PitchingPage() {
           ))}
         </div>
         <div className="pitching-festival__grid" aria-live="polite">
-
-
-        
-          
+            <article className="pitching-festival-card">
+              <img src={festivalImages[selectedYear]} alt="" loading="lazy" />
+              <div>
+                <span>{selectedYear}</span>
+                <a href={festivalHrefs[selectedYear]}>Подробнее</a>
+              </div>
+            </article>
         </div>
       </section>
 
