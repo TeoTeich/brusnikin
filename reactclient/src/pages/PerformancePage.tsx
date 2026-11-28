@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import type { Performance } from "../interfaces";
+import "./PerformancePage.css";
 
 const API_BASE = "https://api.masterbrus.com/performances";
 
