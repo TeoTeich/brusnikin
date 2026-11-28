@@ -528,6 +528,7 @@ select:focus-visible {
   cursor: pointer;
 }
 
+.performance__categories, 
 .afisha__titles {
   display: flex;
   flex-wrap: wrap;
@@ -538,6 +539,7 @@ select:focus-visible {
   list-style: none;
 }
 
+.performance__categories-item, 
 .afisha__titles-item {
   color: var(--muted);
   font-size: 12px;
@@ -545,6 +547,7 @@ select:focus-visible {
   text-transform: uppercase;
 }
 
+.performance__categories-button, 
 .afisha__title-button {
   padding: 0;
   border: 0;
@@ -556,6 +559,7 @@ select:focus-visible {
   cursor: pointer;
 }
 
+.performance__categories-button[aria-pressed="true"], 
 .afisha__title-button[aria-pressed="true"] {
   color: var(--ink);
 }

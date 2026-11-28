@@ -10,7 +10,6 @@ const API_BASE = "https://api.masterbrus.com/performances";
 export default function PerformancesPage() {
   const [categories, setCategories] = useState<PerformanceCategory[]>([]);
   const [selectedCategory, setSelectedCategory] = useState<string>("tekuschie");
-
   const [performances, setPerformances] = useState<PerformancePreview[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -59,23 +58,22 @@ export default function PerformancesPage() {
       <h1 className="performances__heading">Репертуар</h1>
 
       {categories.length > 0 && (
-        <div className="performances__filter">
-          <label className="performances__filter-label" htmlFor="category-select">
-            Категория
-          </label>
-          <select
-            id="category-select"
-            className="performances__select"
-            value={selectedCategory}
-            onChange={(e) => setSelectedCategory(e.target.value)}
-          >
-            {categories.map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.name}
-              </option>
-            ))}
-          </select>
-        </div>
+        <ul className="performance__categories" aria-label="Все спектакли">
+          {categories.map((category) => (
+            <li key={category.id} className="performance__categories-item">
+              <button
+                type="button"
+                className="performance__categories-button"
+                aria-pressed={selectedCategory === category.id}
+                onClick={() =>
+                  setSelectedCategory((current) => (current === category.id ? current : category.id))
+                }
+              >
+                {category.name}
+              </button>
+            </li>
+          ))}
+        </ul>
       )}
 
       {loading && <p className="performances__message">Загрузка…</p>}
