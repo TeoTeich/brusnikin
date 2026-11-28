@@ -110,6 +110,9 @@ export default function IndexPage() {
                 muted
                 loop
                 playsInline
+                preload="auto"
+                disablePictureInPicture
+                controlsList="nodownload nofullscreen noremoteplayback"
                 style={{
                   opacity: logoProgress,
                   transition: "opacity 0.08s linear",
