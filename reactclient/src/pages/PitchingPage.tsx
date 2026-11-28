@@ -2,15 +2,17 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Performance, Person, TheaterData } from "../interfaces";
 
-const festivalYears = [2024, 2025];
+const festivalYears = [2024, 2025, 2026];
 const performanceIds = ["avdotya", "00447", "plotnik", "grisha", "purga"];
 const festivalImages: Partial<Record<number, string>> = {
   2024: "https://admin.masterbrus.com/storage/performance/76/regular_detail_image-615080f2dc186cc07cd06defdc72e906.png",
   2025: "https://admin.masterbrus.com/storage/performance/88/regular_detail_image-88a87469487aae49acc4c33dac5f0343.png",
+  2026: "https://admin.masterbrus.com/storage/performance/95/regular_detail_image-b3af585852c1301baf940fda26d48e87.png"
 };
 const festivalHrefs: Partial<Record<number, string>> = {
   2024: "./performances/pitching",
   2025: "./performances/pitching2025",
+  2026: "./performances/bigday"
 };
 
 export default function PitchingPage() {
@@ -262,10 +264,10 @@ export default function PitchingPage() {
               width="429" 
               height="394" 
               viewBox="0 0 429 394" 
-              fill="none" 
+              fill="var(--ink)"
               xmlns="http://www.w3.org/2000/svg"
             >
-              <path d="M122 1.5V0H3.00002V1.5V3H122V1.5ZM3.00002 179V180.5L415.5 180.5V179V177.5L3.00002 177.5V179ZM1.52588e-05 385V386.5H1.50002V385V383.5H1.52588e-05V385ZM1.50002 385L1.50002 386.5L412.5 386.5V385V383.5L1.50002 383.5L1.50002 385ZM1.50002 386H3.00002V385H1.50002H1.52588e-05V386H1.50002ZM1.50002 385H3.00002L3 -6.59522e-08L1.5 0L-1.66893e-06 6.59522e-08L1.52588e-05 385H1.50002ZM429 179L414 170.34V187.66L429 179ZM426 385L411 376.34V393.66L426 385Z" fill="black"/>
+              <path d="M122 1.5V0H3.00002V1.5V3H122V1.5ZM3.00002 179V180.5L415.5 180.5V179V177.5L3.00002 177.5V179ZM1.52588e-05 385V386.5H1.50002V385V383.5H1.52588e-05V385ZM1.50002 385L1.50002 386.5L412.5 386.5V385V383.5L1.50002 383.5L1.50002 385ZM1.50002 386H3.00002V385H1.50002H1.52588e-05V386H1.50002ZM1.50002 385H3.00002L3 -6.59522e-08L1.5 0L-1.66893e-06 6.59522e-08L1.52588e-05 385H1.50002ZM429 179L414 170.34V187.66L429 179ZM426 385L411 376.34V393.66L426 385Z"/>
             </svg>
           </div>
 

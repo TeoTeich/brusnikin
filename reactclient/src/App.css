@@ -25,6 +25,15 @@
   --serif: "Druk Wide Cy";
 }
 
+:root {
+  color: #111111;
+  background: #ffffff;
+  --paper: #ffffff;
+  --ink: #111111;
+  --line: #111111;
+  --accent: #e13c3c;
+}
+
 :root[data-page="/menu"] {
     color: #ffffff;
     background: #E13C3C;
@@ -32,15 +41,6 @@
   --ink: #ffffff;
   --line: #ffffff;
   --accent: #020202;
-}
-
-:root[data-page="/pitching"] {
-  color: #111111;
-  background: #ffffff;
-  --paper: #ffffff;
-  --ink: #111111;
-  --line: #111111;
-  --accent: #e13c3c;
 }
 
 :root[data-page="/menu"] #scroll-logo-host {
@@ -1730,14 +1730,14 @@ select:focus-visible {
   flex-direction: column;
   justify-content: center;
   border: 0;
-  color: #111;
+  color: var(--ink);
   text-decoration: none;
   text-transform: none;
 }
 
 .pitching-join__links strong {
   width: fit-content;
-  border-bottom: 5px solid #111;
+  border-bottom: 5px solid var(--ink);
   padding-bottom: 2px;
   font: 900 clamp(30px, 4.4vw, 46px)/0.9 var(--serif);
   letter-spacing: 0;
@@ -1749,6 +1749,7 @@ select:focus-visible {
   font-size: 14px;
   font-weight: 800;
   line-height: 1.2;
+  color: var(--ink);
 }
 
 @media (max-width: 720px) {
