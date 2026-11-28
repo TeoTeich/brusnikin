@@ -112,109 +112,97 @@ export default function PerformancesPage() {
   }, [filtered]);
 
   return (
-   <div className="afisha">
-      <h1 className="afisha__heading">Афиша</h1>
+    <div className="afisha">
+      <div className="afisha__header">
+        <h1 className="afisha__heading">Афиша</h1>
 
-      <div className="afisha__controls">
-        <div className="afisha__filter" ref={monthFilterRef}>
-          <button
-            id="month-select"
-            type="button"
-            className="afisha__select"
-            aria-label="Выбрать месяц"
-            aria-haspopup="listbox"
-            aria-expanded={monthMenuOpen}
-            aria-controls="month-options"
-            aria-activedescendant={
-              monthMenuOpen ? `month-option-${activeMonthIndex}` : undefined
-            }
-            onClick={() => {
-              if (!monthMenuOpen) {
-                setActiveMonthIndex(Math.max(selectedMonthIndex, 0));
+        <div className="afisha__controls">
+          <div className="afisha__filter" ref={monthFilterRef}>
+            <button
+              id="month-select"
+              type="button"
+              className="afisha__select"
+              aria-label="Выбрать месяц"
+              aria-haspopup="listbox"
+              aria-expanded={monthMenuOpen}
+              aria-controls="month-options"
+              aria-activedescendant={
+                monthMenuOpen ? `month-option-${activeMonthIndex}` : undefined
               }
-              setMonthMenuOpen((open) => !open);
-            }}
-            onKeyDown={(event) => {
-              if (event.key === "ArrowDown" || event.key === "ArrowUp") {
-                event.preventDefault();
+              onClick={() => {
                 if (!monthMenuOpen) {
                   setActiveMonthIndex(Math.max(selectedMonthIndex, 0));
-                  setMonthMenuOpen(true);
-                  return;
                 }
-
-                setActiveMonthIndex((index) =>
-                  event.key === "ArrowDown"
-                    ? (index + 1) % monthOptions.length
-                    : (index - 1 + monthOptions.length) % monthOptions.length,
-                );
-              } else if (event.key === "Home" && monthMenuOpen) {
-                event.preventDefault();
-                setActiveMonthIndex(0);
-              } else if (event.key === "End" && monthMenuOpen) {
-                event.preventDefault();
-                setActiveMonthIndex(monthOptions.length - 1);
-              } else if (
-                (event.key === "Enter" || event.key === " ") &&
-                monthMenuOpen
-              ) {
-                event.preventDefault();
-                setSelectedMonth(monthOptions[activeMonthIndex].value);
-                setMonthMenuOpen(false);
-              } else if (event.key === "Escape" && monthMenuOpen) {
-                event.preventDefault();
-                setMonthMenuOpen(false);
-              }
-            }}
-          >
-            {monthOptions[selectedMonthIndex]?.label ?? "Все время"}
-          </button>
-          {monthMenuOpen && (
-            <ul
-              id="month-options"
-              className="afisha__month-options"
-              role="listbox"
-              aria-label="Выберите месяц"
-            >
-              {monthOptions.map((option, index) => (
-                <li
-                  key={option.value}
-                  id={`month-option-${index}`}
-                  className="afisha__month-option"
-                  role="option"
-                  aria-selected={selectedMonth === option.value}
-                  data-active={activeMonthIndex === index}
-                  onMouseEnter={() => setActiveMonthIndex(index)}
-                  onClick={() => {
-                    setSelectedMonth(option.value);
-                    setMonthMenuOpen(false);
-                  }}
-                >
-                  {option.label}
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-
-        {uniqueTitles.length > 0 && (
-          <ul className="afisha__titles" aria-label="Все спектакли">
-            {uniqueTitles.map((title) => (
-              <li key={title} className="afisha__titles-item">
-                <button
-                  type="button"
-                  className="afisha__title-button"
-                  aria-pressed={selectedTitle === title}
-                  onClick={() =>
-                    setSelectedTitle((current) => (current === title ? null : title))
+                setMonthMenuOpen((open) => !open);
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+                  event.preventDefault();
+                  if (!monthMenuOpen) {
+                    setActiveMonthIndex(Math.max(selectedMonthIndex, 0));
+                    setMonthMenuOpen(true);
+                    return;
                   }
-                >
-                  {title}
-                </button>
-              </li>
-            ))}
-          </ul>
-        )}
+                  setActiveMonthIndex((index) =>
+                    event.key === "ArrowDown"
+                      ? (index + 1) % monthOptions.length
+                      : (index - 1 + monthOptions.length) % monthOptions.length,
+                  );
+                } else if (event.key === "Home" && monthMenuOpen) {
+                  event.preventDefault();
+                  setActiveMonthIndex(0);
+                } else if (event.key === "End" && monthMenuOpen) {
+                  event.preventDefault();
+                  setActiveMonthIndex(monthOptions.length - 1);
+                } else if (
+                  (event.key === "Enter" || event.key === " ") &&
+                  monthMenuOpen
+                ) {
+                  event.preventDefault();
+                  setSelectedMonth(monthOptions[activeMonthIndex].value);
+                  setMonthMenuOpen(false);
+                } else if (event.key === "Escape" && monthMenuOpen) {
+                  event.preventDefault();
+                  setMonthMenuOpen(false);
+                }
+              }}
+            >
+              {monthOptions[selectedMonthIndex]?.label ?? "Все время"}
+            </button>
+            {monthMenuOpen && (
+              <ul
+                id="month-options"
+                className="afisha__month-options"
+                role="listbox"
+                aria-label="Выберите месяц"
+              >
+                {monthOptions.map((option, index) => (
+                  <li
+                    key={option.value}
+                    id={`month-option-${index}`}
+                    className="afisha__month-option"
+                    role="option"
+                    aria-selected={selectedMonth === option.value}
+                    data-active={activeMonthIndex === index}
+                    onMouseEnter={() => setActiveMonthIndex(index)}
+                    onClick={() => {
+                      setSelectedMonth(option.value);
+                      setMonthMenuOpen(false);
+                    }}
+                  >
+                    {option.label}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+
+          <TitleSelect
+            titles={uniqueTitles}
+            selectedTitle={selectedTitle}
+            onChange={setSelectedTitle}
+          />
+        </div>
       </div>
 
       {loading && <p className="afisha__message">Загрузка…</p>}
@@ -253,27 +241,27 @@ export default function PerformancesPage() {
                     </div>
 
                     <div className="afisha__event-body">
-                      {e.premiere && (
-                        <span className="afisha__badge">Премьера</span>
-                      )}
-                      <h3 className="afisha__event-title">{e.name}</h3>
+                      {e.premiere && <span className="afisha__badge">Премьера</span>}
+                      <div className="afisha__event-row">
+                        <h3 className="afisha__event-title">{e.name}</h3>
+                        {e.url ? (
+                          <a
+                            className="afisha__buy"
+                            href={e.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            КУПИТЬ БИЛЕТЫ
+                          </a>
+                        ) : (
+                          <span className="afisha__buy afisha__buy--disabled">
+                            КУПИТЬ БИЛЕТ
+                          </span>
+                        )}
+                      </div>
                       <p className="afisha__event-meta">
                         {e.time}, {e.place}
                       </p>
-                      {e.url ? (
-                        <a
-                          className="afisha__buy"
-                          href={e.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Купить билет
-                        </a>
-                      ) : (
-                        <span className="afisha__buy afisha__buy--disabled">
-                          Купить билет
-                        </span>
-                      )}
                     </div>
                   </article>
                 ))}
@@ -286,8 +274,121 @@ export default function PerformancesPage() {
   );
 }
 
+interface TitleSelectProps {
+  titles: string[];
+  selectedTitle: string | null;
+  onChange: (title: string | null) => void;
+}
+
+function TitleSelect({ titles, selectedTitle, onChange }: TitleSelectProps) {
+  const [open, setOpen] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+  const filterRef = useRef<HTMLDivElement>(null);
+
+  const options = [
+    { value: null as string | null, label: "Все спектакли" },
+    ...titles.map((title) => ({ value: title as string | null, label: title })),
+  ];
+
+  const selectedIndex = Math.max(
+    options.findIndex((option) => option.value === selectedTitle),
+    0,
+  );
+
+  useEffect(() => {
+    if (!open) return;
+    function closeOnOutsideClick(event: PointerEvent) {
+      if (
+        event.target instanceof Node &&
+        !filterRef.current?.contains(event.target)
+      ) {
+        setOpen(false);
+      }
+    }
+    document.addEventListener("pointerdown", closeOnOutsideClick);
+    return () =>
+      document.removeEventListener("pointerdown", closeOnOutsideClick);
+  }, [open]);
+
+  if (titles.length === 0) return null;
+
+  return (
+    <div className="afisha__filter" ref={filterRef}>
+      <button
+        id="title-select"
+        type="button"
+        className="afisha__select"
+        aria-label="Выбрать спектакль"
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        aria-controls="title-options"
+        aria-activedescendant={open ? `title-option-${activeIndex}` : undefined}
+        onClick={() => {
+          if (!open) setActiveIndex(selectedIndex);
+          setOpen((o) => !o);
+        }}
+        onKeyDown={(event) => {
+          if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+            event.preventDefault();
+            if (!open) {
+              setActiveIndex(selectedIndex);
+              setOpen(true);
+              return;
+            }
+            setActiveIndex((i) =>
+              event.key === "ArrowDown"
+                ? (i + 1) % options.length
+                : (i - 1 + options.length) % options.length,
+            );
+          } else if (event.key === "Home" && open) {
+            event.preventDefault();
+            setActiveIndex(0);
+          } else if (event.key === "End" && open) {
+            event.preventDefault();
+            setActiveIndex(options.length - 1);
+          } else if ((event.key === "Enter" || event.key === " ") && open) {
+            event.preventDefault();
+            onChange(options[activeIndex].value);
+            setOpen(false);
+          } else if (event.key === "Escape" && open) {
+            event.preventDefault();
+            setOpen(false);
+          }
+        }}
+      >
+        {options[selectedIndex]?.label ?? "Все спектакли"}
+      </button>
+      {open && (
+        <ul
+          id="title-options"
+          className="afisha__month-options"
+          role="listbox"
+          aria-label="Выберите спектакль"
+        >
+          {options.map((option, index) => (
+            <li
+              key={option.value ?? "__all__"}
+              id={`title-option-${index}`}
+              className="afisha__month-option"
+              role="option"
+              aria-selected={selectedTitle === option.value}
+              data-active={activeIndex === index}
+              onMouseEnter={() => setActiveIndex(index)}
+              onClick={() => {
+                onChange(option.value);
+                setOpen(false);
+              }}
+            >
+              {option.label}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
 function parseISODate(iso: string): Date {
-  // release_date is "YYYY-MM-DD" — parse as local date to avoid TZ shifts
   const [y, m, d] = iso.split("-").map(Number);
   return new Date(y, m - 1, d);
 }
@@ -305,7 +406,7 @@ function weekdayShort(iso: string): string {
 }
 
 function monthKey(iso: string): string {
-  return iso.slice(0, 7); // "YYYY-MM"
+  return iso.slice(0, 7);
 }
 
 function monthLabel(key: string): string {
@@ -314,6 +415,6 @@ function monthLabel(key: string): string {
 }
 
 interface GroupedDay {
-  date: string; // "YYYY-MM-DD"
+  date: string;
   events: Event[];
 }
