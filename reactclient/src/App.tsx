@@ -1,4 +1,5 @@
-import { Routes, Route, Link } from "react-router-dom";
+import { Routes, Route, Link, useLocation } from "react-router-dom";
+import { useLayoutEffect } from "react";
 import Header from "./components/Header";
 import IndexPage from "./pages/index";
 import PerformancesPage from "./pages/PerformancesPage";
@@ -9,6 +10,16 @@ import MenuPage from "./pages/MenuPage";
 import "./App.css";
 
 function App() {
+  const { pathname } = useLocation();
+
+  useLayoutEffect(() => {
+    document.documentElement.dataset.page = pathname;
+
+    return () => {
+      delete document.documentElement.dataset.page;
+    };
+  }, [pathname]);
+
   return (
     <>
       <Header />
