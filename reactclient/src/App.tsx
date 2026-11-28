@@ -9,6 +9,7 @@ import AfishaPage from "./pages/AfishaPage";
 import MenuPage from "./pages/MenuPage";
 import PitchingPage from "./pages/PitchingPage";
 import "./App.css";
+import PerformancePage from "./pages/PerformancePage";
 
 function App() {
   const { pathname } = useLocation();
@@ -32,6 +33,7 @@ function App() {
         <Route path="/contacts" element={<ContactsPage />} />
         <Route path="/menu" element={<MenuPage />} />
         <Route path="/pitching" element={<PitchingPage />} />
+        <Route path="/performances/:id" element={<PerformancePage />} />
         <Route
           path="*"
           element={

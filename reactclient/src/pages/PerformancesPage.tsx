@@ -97,17 +97,18 @@ export default function PerformancesPage() {
               <div className="performance__body">
                 <h2 className="performance__title">{p.name}</h2>
                 <p className="performance__subtitle">{p.title}</p>
-                {(p.directors??[]).length > 0 && (
-                  <p className="performance__meta">
-                    <strong>Режиссёр:</strong> {p.directors??[].join(", ")}
-                  </p>
-                )}
-                {(p.upcoming_dates??[]).length > 0 && (
-                  <p className="performance__meta">
-                    <strong>Ближайшие даты:</strong>{" "}
-                    {p.upcoming_dates??[].map((d) => formatShortDate(d)).join(", ")}
-                  </p>
-                )}
+                {(p.directors ?? []).length > 0 && (
+                <p className="performance__meta">
+                  <strong>Режиссёр:</strong> {normalizeDirectors(p.directors).join(", ")}
+                </p>
+              )}
+              {(p.upcoming_dates ?? []).length > 0 && (
+                <p className="performance__meta">
+                  <strong>Ближайшие даты:</strong>{" "}
+                  {(p.upcoming_dates ?? []).map((d) => formatShortDate(d)).join(", ")}
+                </p>
+              )}
+
               </div>
             </article>
           ))}
@@ -122,4 +123,19 @@ function formatShortDate(iso: string): string {
   const day = String(d.getDate()).padStart(2, "0");
   const month = String(d.getMonth() + 1).padStart(2, "0");
   return `${day}.${month}`;
+}
+
+function normalizeDirectors(value: unknown): string[] {
+  if (Array.isArray(value)) {
+    return value
+      .map((d) => String(d).trim())
+      .filter(Boolean);
+  }
+  if (typeof value === "string") {
+    return value
+      .split(/[,;]/)
+      .map((d) => d.trim())
+      .filter(Boolean);
+  }
+  return [];
 }
