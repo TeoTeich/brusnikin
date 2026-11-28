@@ -7,6 +7,7 @@ import ContactsPage from "./pages/ContactsPage";
 import TheaterPage from "./pages/TheaterPage";
 import AfishaPage from "./pages/AfishaPage";
 import MenuPage from "./pages/MenuPage";
+import PitchingPage from "./pages/PitchingPage";
 import "./App.css";
 
 function App() {
@@ -30,6 +31,7 @@ function App() {
         <Route path="/afisha" element={<AfishaPage />} />
         <Route path="/contacts" element={<ContactsPage />} />
         <Route path="/menu" element={<MenuPage />} />
+        <Route path="/pitching" element={<PitchingPage />} />
         <Route
           path="*"
           element={

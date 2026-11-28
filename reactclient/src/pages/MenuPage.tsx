@@ -42,7 +42,7 @@ export default function MenuPage() {
           <h2 id="pitching-title" className="menu-page__section-title">
             03 / Создавать
           </h2>
-          <Link className="menu-page__pitching-link" to="/contacts">
+          <Link className="menu-page__pitching-link" to="/pitching">
             <span>Питчинг</span>
             <span className="menu-page__pitching-route">
               От эскиза
