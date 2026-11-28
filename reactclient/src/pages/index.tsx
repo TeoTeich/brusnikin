@@ -19,6 +19,16 @@ export default function IndexPage() {
   });
   const [selectedDay, setSelectedDay] = useState<CalendarDay | null>(null);
   const eventDialogRef = useRef<HTMLDialogElement>(null);
+  const [logoProgress, setLogoProgress] = useState(0);
+
+  useEffect(() => {
+    const onProgress = (e: Event) => {
+      const ce = e as CustomEvent<{ progress: number }>;
+      setLogoProgress(ce.detail.progress);
+    };
+    window.addEventListener("scroll-logo:progress", onProgress);
+    return () => window.removeEventListener("scroll-logo:progress", onProgress);
+  }, []);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -93,7 +103,15 @@ export default function IndexPage() {
           {/* авдотья */}
           <section className="index-section index-section__avdotya">
             <div className="image-container">
-              <img className="logo-img" src='../images/6c1b3d3b1a21da55f3c4176afcf743d81ed21f3f.png'/>
+              <img
+                className="logo-img"
+                src="../images/6c1b3d3b1a21da55f3c4176afcf743d81ed21f3f.png"
+                alt="Авдотья"
+                style={{
+                  opacity: logoProgress,
+                  transition: "opacity 0.08s linear",
+                }}
+              />
             </div>
           </section>
 
