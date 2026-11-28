@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState } from "react"; 
+import { Link } from "react-router-dom";
 import type {
   PerformancePreview, 
   PerformancesResponse, 
@@ -95,7 +96,7 @@ export default function PerformancesPage() {
                 loading="lazy"
               />
               <div className="performance__body">
-                <h2 className="performance__title">{p.name}</h2>
+                <h2 className="performance__title"><Link to={`/performances/${p.id}`}>{p.name}</Link></h2>
                 <p className="performance__subtitle">{p.title}</p>
                 {(p.directors ?? []).length > 0 && (
                 <p className="performance__meta">

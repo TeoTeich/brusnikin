@@ -127,7 +127,8 @@ select:focus-visible {
   display: flex;
   min-height: calc(100dvh - 80px - 16px);
   flex-direction: column;
-  padding: clamp(20px, 3.5vw, 42px) clamp(20px, 5.5vw, 64px) 24px;
+  padding: clamp(20px, 3.5vw, 42px) clamp(20px, 5.5vw, 64px) 24px; 
+  padding-top: 0px; 
 }
 
 .menu-page a {
@@ -702,7 +703,6 @@ select:focus-visible {
   gap: 8px 20px;
   margin: 0 0 16px;
   padding: 0 0 24px;
-  border-bottom: 1px solid var(--line);
   list-style: none;
 }
 

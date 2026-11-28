@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Event, EventsResponse } from "../interfaces";
 import "./AfishaSelect.css";
+import { Link } from "react-router-dom";
 
 const API_BASE = "https://api.masterbrus.com/schedule_performances";
 
@@ -243,7 +244,7 @@ export default function PerformancesPage() {
                     <div className="afisha__event-body">
                       {e.premiere && <span className="afisha__badge">Премьера</span>}
                       <div className="afisha__event-row">
-                        <h3 className="afisha__event-title">{e.name}</h3>
+                        <h3 className="afisha__event-title"><Link to={`/performances/${e.id}`}>{e.name}</Link></h3>
                         {e.url ? (
                           <a
                             className="afisha__buy"

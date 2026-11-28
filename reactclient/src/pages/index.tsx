@@ -292,7 +292,7 @@ export default function IndexPage() {
                           alt={event.name}
                         />
                         <div className="home-event-preview__body">
-                          <h3>{event.name}</h3>
+                          <h3><Link to={`/performances/${event.id}`}>{event.name}</Link></h3>
                           <p>
                             {[event.time, event.place].filter(Boolean).join(" · ")}
                           </p>
