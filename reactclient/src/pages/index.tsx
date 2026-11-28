@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import type {
   ITheatreResponse,
   RepertoryItem,
-  Article,
   PosterItem,
   EventPreview,
 } from "../interfaces";
@@ -41,7 +40,6 @@ export default function IndexPage() {
           video: json.video ?? null,
           image: json.image ?? null,
           repertory: json.repertory ?? [],
-          articles: json.articles ?? [],
           poster: json.poster ?? [],
           events: json.events ?? {},
         };
@@ -93,7 +91,7 @@ export default function IndexPage() {
 
       {!loading && !error && data && (
         <>
-          {/* 1. ВИДЕО-БЛОК */}
+          {/* видео */}
           {data.video && (
             <section className="index-section index-section--video">
               <video
@@ -107,19 +105,7 @@ export default function IndexPage() {
             </section>
           )}
 
-          {/* 2. РЕПЕРТУАР */}
-          {data.repertory.length > 0 && (
-            <section className="index-section">
-              <h2 className="index-section__heading">Репертуар</h2>
-              <div className="index-repertory">
-                {data.repertory.map((p) => (
-                  <RepertoryCard key={p.id} item={p} />
-                ))}
-              </div>
-            </section>
-          )}
-
-          {/* 3. АФИША */}
+          {/* афиша */}
           {Object.keys(data.events).length > 0 && (
             <section className="index-section index-section--calendar">
               <div className="home-calendar">
@@ -192,9 +178,6 @@ export default function IndexPage() {
 
                 <div className="home-calendar__footer">
                   <Link to="/afisha">Все события →</Link>
-                  <span className="home-calendar__wordmark" aria-hidden="true">
-                    Брусникина
-                  </span>
                 </div>
               </div>
 
@@ -260,29 +243,20 @@ export default function IndexPage() {
             </section>
           )}
 
-          {/* 4. СТАТЬИ */}
-          {data.articles.length > 0 && (
+          {/* репертуар */}
+          {data.repertory.length > 0 && (
             <section className="index-section">
-              <h2 className="index-section__heading">Статьи</h2>
-              <div className="index-articles">
-                {data.articles.map((a) => (
-                  <ArticleCard key={a.id} item={a} />
+              <h2 className="index-section__heading">Репертуар</h2>
+              <div className="index-repertory">
+                {data.repertory.map((p) => (
+                  <RepertoryCard key={p.id} item={p} />
                 ))}
-              </div>
+              </div> 
+              
+              <Link to="/performances">Весь репертуар →</Link>
             </section>
           )}
 
-          {/* 5. АФИША / ПОСТЕР */}
-          {data.poster.length > 0 && (
-            <section className="index-section">
-              <h2 className="index-section__heading">Плакаты</h2>
-              <div className="index-poster">
-                {data.poster.map((item, idx) => (
-                  <PosterCard key={`${item.id}-${idx}`} item={item} />
-                ))}
-              </div>
-            </section>
-          )}
         </>
       )}
     </div>
@@ -314,62 +288,6 @@ function RepertoryCard({ item }: { item: RepertoryItem }) {
             {item.upcoming_dates.map(formatShortDate).join(", ")}
           </p>
         )}
-      </div>
-    </article>
-  );
-}
-
-/* ---------- КАРТОЧКА СТАТЬИ ---------- */
-
-function ArticleCard({ item }: { item: Article }) {
-  return (
-    <article className="article-card">
-      <img
-        className="article-card__image"
-        src={item.image}
-        alt={item.title}
-        loading="lazy"
-      />
-      <div className="article-card__body">
-        <h3 className="article-card__title">{item.title}</h3>
-        {item.tags.length > 0 && (
-          <p className="article-card__tags">
-            {item.tags.map((t) => t.title).join(" · ")}
-          </p>
-        )}
-        <p className="article-card__date">
-          {formatFullDate(item.published_at)}
-        </p>
-      </div>
-    </article>
-  );
-}
-
-/* ---------- КАРТОЧКА ПОСТЕРА ---------- */
-
-function PosterCard({ item }: { item: PosterItem }) {
-  return (
-    <article className="poster-card">
-      <img
-        className="poster-card__image"
-        src={item.image}
-        alt={item.name}
-        loading="lazy"
-      />
-      <div className="poster-card__body">
-        <h3 className="poster-card__title">{item.name}</h3>
-        <p className="poster-card__place">{item.place}</p>
-        <p className="poster-card__date">
-          {formatFullDate(item.release_date)}
-        </p>
-        <a
-          className="poster-card__link"
-          href={item.url}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Купить билет
-        </a>
       </div>
     </article>
   );

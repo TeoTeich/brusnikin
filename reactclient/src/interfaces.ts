@@ -104,8 +104,7 @@ export interface Performance {
   share: ShareInfo;
   sponsor_categories: SponsorCategory[];
   // creative_team: CreativeTeamMember[]; 
-  actors: Actor[];
-  //articles: Article[];
+  actors: Actor[]; 
   related_performances: PerformancePreview[];
   performance_schedules: PerformanceSchedule[];
 } 
@@ -159,15 +158,6 @@ export interface Tag {
   slug: string;
 }
 
-export interface Article {
-  id: string;
-  title: string;
-  tags: Tag[];
-  image: string;
-  image_thumb: string;
-  published_at: string;
-}
-
 export interface PosterItem {
   id: string;
   release_date: string;
@@ -205,8 +195,7 @@ export type EventPreviewsMap = Record<string, EventPreview[]>;
 export interface ITheatreResponse {
   video: string | null;
   image: string | null;
-  repertory: RepertoryItem[];
-  articles: Article[];
+  repertory: RepertoryItem[]; 
   poster: PosterItem[];
   events: EventPreviewsMap;
 }
