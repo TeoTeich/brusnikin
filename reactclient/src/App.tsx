@@ -5,6 +5,7 @@ import PerformancesPage from "./pages/PerformancesPage";
 import ContactsPage from "./pages/ContactsPage";
 import TheaterPage from "./pages/TheaterPage";
 import AfishaPage from "./pages/AfishaPage";
+import MenuPage from "./pages/MenuPage";
 import "./App.css";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Route path="/collective" element={<TheaterPage />} />
         <Route path="/afisha" element={<AfishaPage />} />
         <Route path="/contacts" element={<ContactsPage />} />
+        <Route path="/menu" element={<MenuPage />} />
         <Route
           path="*"
           element={
