@@ -1,6 +1,7 @@
 // src/scroll-logo.ts
-// Оверлей: два SVG стартуют друг под другом по центру (крупно) и при скролле
-// разъезжаются в левый верхний и правый нижний углы, уменьшаясь до END_SCALE.
+// Оверлей: два SVG стартуют друг под другом по центру (крупно).
+// Пока страница заблокирована, wheel/touch/клавиши двигают «виртуальный»
+// прогресс; когда он доходит до 1, SVG в углах, скролл страницы разблокируется.
 // Клик ведёт на главную. Стили изолированы Shadow DOM.
 
 declare global {
@@ -24,15 +25,19 @@ export {};
 
   // ====== Настройки ======
   let HOME_URL = "/";
-  const DIST = 400;              // px скролла до полного «разлёта»
+  const DIST = 400;                 // «виртуальная» дистанция прогресса (px)
   const MAX_Z = 2147483647;
-  const LOGO_COLOR = "#24211f";
+  const LOGO_COLOR = "#e0cfac";
 
   const LOGO_WIDTH_CSS = "min(60vw, 361px)";
-  const EDGE_GAP = 24;           // отступ от края в углу
-  const CENTER_GAP = 12;         // зазор между логотипами в центре
-  const START_SCALE = 2.00;      // масштаб в центре (крупнее)
-  const END_SCALE   = 0.65;      // конечный масштаб в углу
+  const EDGE_GAP = 24;
+  const CENTER_GAP = 12;
+  const START_SCALE = 2.00;
+  const END_SCALE   = 0.65;
+
+  const SCROLL_KEYS = new Set([
+    "ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " ",
+  ]);
   // ======================
 
   const PATH_A =
@@ -94,18 +99,12 @@ export {};
     remeasure: () => void;
   }
 
-  // Кэш видимой области (без скроллбаров)
   let viewportW = document.documentElement.clientWidth;
   let viewportH = document.documentElement.clientHeight;
-  // Реальная ширина/высота скроллбара
-  let scrollbarW = Math.max(0, window.innerWidth - viewportW);
-  let scrollbarH = Math.max(0, window.innerHeight - viewportH);
 
   function updateViewport(): void {
     viewportW = document.documentElement.clientWidth;
     viewportH = document.documentElement.clientHeight;
-    scrollbarW = Math.max(0, window.innerWidth - viewportW);
-    scrollbarH = Math.max(0, window.innerHeight - viewportH);
   }
 
   function parseViewBox(viewBox: string): { vbW: number; vbH: number } {
@@ -149,13 +148,10 @@ export {};
     let cachedH = 0;
 
     function measure(): void {
-      // Измеряем ширину SVG по CSS (без transform).
-      // В момент инициализации transform ещё не задан.
       const prevTransform = svg.style.transform;
       svg.style.transform = "none";
       const rect = svg.getBoundingClientRect();
       cachedW = rect.width;
-      // Высоту берём из пропорции viewBox — надёжнее, чем rect.height
       cachedH = cachedW * (vbH / vbW);
       svg.style.transform = prevTransform;
     }
@@ -171,14 +167,10 @@ export {};
         const vw = viewportW;
         const vh = viewportH;
 
-        // Масштаб: от START_SCALE в центре до END_SCALE в углу
         const scale = START_SCALE - p * (START_SCALE - END_SCALE);
-
-        // Визуальный размер с учётом масштаба
         const visW = cachedW * scale;
         const visH = cachedH * scale;
 
-        // Конечная точка — ЦЕНТР svg в углу с учётом скроллбара
         let endCx: number;
         let endCy: number;
         if (corner === "top-left") {
@@ -189,22 +181,15 @@ export {};
           endCy = vh - EDGE_GAP - visH / 2;
         }
 
-        // Стартовая точка — ЦЕНТР svg по центру экрана,
-        // друг под другом по Y с зазором CENTER_GAP.
         const startCx = vw / 2;
         const startCy =
           corner === "top-left"
             ? vh / 2 - visH / 2 - CENTER_GAP / 2
             : vh / 2 + visH / 2 + CENTER_GAP / 2;
 
-        // Интерполяция центра
         const cx = lerp(startCx, endCx, p);
         const cy = lerp(startCy, endCy, p);
 
-        // left/top задают левый верхний угол, но translate(-50%,-50%)
-        // центрирует SVG вокруг (left, top) — т.е. left/top = центр.
-        // scale() применяется вокруг transform-origin: center center,
-        // поэтому визуальный центр совпадает с (left, top) при любом scale.
         svg.style.left = `${cx}px`;
         svg.style.top = `${cy}px`;
         svg.style.transform = `translate(-50%, -50%) scale(${scale})`;
@@ -212,7 +197,6 @@ export {};
     };
   }
 
-  // SVG №2 (полоса снизу) → левый верхний угол
   const logoSvgTopLeft = makeLogo(
     "0 0 360 41",
     PATH_A,
@@ -220,7 +204,6 @@ export {};
     "top-left",
   );
 
-  // SVG №1 (полоса сверху) → правый нижний угол
   const logoSvgBottomRight = makeLogo(
     "0 0 361 41",
     PATH_B,
@@ -248,52 +231,93 @@ export {};
     });
   });
 
-  // Прогресс скролла
+  // ----- Прогресс + блокировка -----
+  let progress = 0;
+  let locked = true;
   let raf: number | null = null;
 
-  function apply(p: number): void {
-    logoSvgTopLeft.apply(p);
-    logoSvgBottomRight.apply(p);
+  function setLock(value: boolean): void {
+    locked = value;
+    document.documentElement.style.overflow = value ? "hidden" : "";
+    document.body.style.overflow = value ? "hidden" : "";
   }
 
-  function onScroll(): void {
+  function apply(): void {
+    logoSvgTopLeft.apply(progress);
+    logoSvgBottomRight.apply(progress);
+  }
+
+  function scheduleApply(): void {
     if (raf !== null) return;
     raf = window.requestAnimationFrame(() => {
       updateViewport();
-      const p = clamp(window.scrollY / DIST, 0, 1);
-      apply(p);
+      apply();
       raf = null;
     });
   }
 
-  window.addEventListener("scroll", onScroll, { passive: true });
+  function advance(delta: number): void {
+    if (!locked) return;
+    progress = clamp(progress + delta / DIST, 0, 1);
+    scheduleApply();
+    if (progress >= 1) setLock(false);
+  }
 
-  window.addEventListener(
-    "resize",
-    () => {
-      window.requestAnimationFrame(() => {
-        updateViewport();
-        logoSvgTopLeft.remeasure();
-        logoSvgBottomRight.remeasure();
-        onScroll();
-      });
-    },
-    { passive: true },
-  );
+  // Колесо
+  window.addEventListener("wheel", (e) => {
+    if (!locked) return;
+    e.preventDefault();
+    advance(e.deltaY);
+  }, { passive: false });
 
-  // Первичная инициализация
+  // Тач
+  let touchStartY = 0;
+  window.addEventListener("touchstart", (e) => {
+    if (!locked) return;
+    touchStartY = e.touches[0]?.clientY ?? 0;
+  }, { passive: true });
+
+  window.addEventListener("touchmove", (e) => {
+    if (!locked) return;
+    e.preventDefault();
+    const y = e.touches[0]?.clientY ?? touchStartY;
+    advance(touchStartY - y);
+    touchStartY = y;
+  }, { passive: false });
+
+  // Клавиатура
+  window.addEventListener("keydown", (e) => {
+    if (!locked) return;
+    if (!SCROLL_KEYS.has(e.key)) return;
+    e.preventDefault();
+    const step = e.key === " " || e.key === "PageDown" ? 120 : 40;
+    const dir = e.key === "ArrowUp" || e.key === "PageUp" ? -1 : 1;
+    advance(dir * step);
+  });
+
+  // Ресайз
+  window.addEventListener("resize", () => {
+    window.requestAnimationFrame(() => {
+      updateViewport();
+      logoSvgTopLeft.remeasure();
+      logoSvgBottomRight.remeasure();
+      scheduleApply();
+    });
+  }, { passive: true });
+
+  // Инициализация
   updateViewport();
-  apply(0);
-  onScroll();
+  setLock(true);
+  apply();
 
   // Публичный API
   window.ScrollLogo = {
     setHome(url: string): void {
       HOME_URL = url;
     },
-    refresh: onScroll,
+    refresh: scheduleApply,
     destroy(): void {
-      window.removeEventListener("scroll", onScroll);
+      setLock(false);
       if (raf !== null) window.cancelAnimationFrame(raf);
       host.remove();
       window.__scrollLogoInited = false;
