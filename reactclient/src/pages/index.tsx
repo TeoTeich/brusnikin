@@ -229,7 +229,7 @@ export default function IndexPage() {
                       <polyline points="388 1.5 400 5 388 8.5"></polyline>
                     </svg>
                   <Link to="/afisha">Все события</Link>
-                                     <svg 
+                    <svg 
                       width="400px"    
                       height="10px"    
                       viewBox="0 0 400 10" 
@@ -334,7 +334,20 @@ export default function IndexPage() {
                       <polyline points="388 1.5 400 5 388 8.5"></polyline>
                     </svg>
                     <Link to="/performances">Весь репертуар</Link>
-                   
+                   <svg 
+                      width="400px"    
+                      height="10px"    
+                      viewBox="0 0 400 10" 
+                      fill="none" 
+                      stroke="currentColor" 
+                      stroke-width="1" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                    >
+                      <line x1="0" y1="5" x2="400" y2="5"></line>
+                      
+                      <polyline points="388 1.5 400 5 388 8.5"></polyline>
+                    </svg>
               </div>
             </section>
           )}

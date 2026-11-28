@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
-import type { Performance, PerformancePreview, Person, TheaterData } from "../interfaces";
+import type { Performance, Person, TheaterData } from "../interfaces";
 
 const festivalYears = [2024, 2025, 2026];
 const performanceIds = ["avdotya", "00447", "plotnik", "grisha", "purga"];
