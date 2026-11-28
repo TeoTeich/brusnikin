@@ -91,23 +91,16 @@ export default function IndexPage() {
 
       {!loading && !error && data && (
         <>
-          {/* видео */}
-          {data.video && (
-            <section className="index-section index-section--video">
-              <video
-                className="index-video"
-                src={data.video}
-                autoPlay
-                muted
-                loop
-                playsInline
-              />
-            </section>
-          )}
+          {/* авдотья */}
+          <section className="index-section index-section__avdotya">
+            <div className="image-container">
+              <img className="logo-img" src='../images/6c1b3d3b1a21da55f3c4176afcf743d81ed21f3f.png'/>
+            </div>
+          </section>
 
           {/* афиша */}
           {Object.keys(data.events).length > 0 && (
-            <section className="index-section index-section--calendar">
+            <section className="index-section">
               <div className="home-calendar">
                 <h2 className="home-calendar__title">Афиша</h2>
 
@@ -123,11 +116,25 @@ export default function IndexPage() {
                       )
                     }
                   >
-                    ←
+                  <svg 
+                    width="400px"    
+                    height="10px"    
+                    viewBox="0 0 400 10" 
+                    fill="none" 
+                    stroke="currentColor" 
+                    stroke-width="1" 
+                    stroke-linecap="round" 
+                    stroke-linejoin="round"
+                  >
+                    <line x1="400" y1="5" x2="0" y2="5"></line>
+                    <polyline points="12 1.5 0 5 12 8.5"></polyline>
+                  </svg>
                   </button>
+                  
                   <h3 className="home-calendar__month" aria-live="polite">
                     {formatMonth(calendarMonth)}
                   </h3>
+                  
                   <button
                     className="home-calendar__month-button"
                     type="button"
@@ -139,7 +146,20 @@ export default function IndexPage() {
                       )
                     }
                   >
-                    →
+                    <svg 
+                      width="400px"    
+                      height="10px"    
+                      viewBox="0 0 400 10" 
+                      fill="none" 
+                      stroke="currentColor" 
+                      stroke-width="1" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                    >
+                      <line x1="0" y1="5" x2="400" y2="5"></line>
+                      
+                      <polyline points="388 1.5 400 5 388 8.5"></polyline>
+                    </svg>
                   </button>
                 </div>
 
@@ -177,8 +197,36 @@ export default function IndexPage() {
                 </div>
 
                 <div className="home-calendar__footer">
-                  <Link to="/afisha">Все события →</Link>
-                </div>
+                   <svg 
+                      width="400px"    
+                      height="10px"    
+                      viewBox="0 0 400 10" 
+                      fill="none" 
+                      stroke="transparent" 
+                      stroke-width="1" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                    >
+                      <line x1="0" y1="5" x2="400" y2="5"></line>
+                      
+                      <polyline points="388 1.5 400 5 388 8.5"></polyline>
+                    </svg>
+                  <Link to="/afisha">Все события</Link>
+                                     <svg 
+                      width="400px"    
+                      height="10px"    
+                      viewBox="0 0 400 10" 
+                      fill="none" 
+                      stroke="currentColor" 
+                      stroke-width="1" 
+                      stroke-linecap="round" 
+                      stroke-linejoin="round"
+                    >
+                      <line x1="0" y1="5" x2="400" y2="5"></line>
+                      
+                      <polyline points="388 1.5 400 5 388 8.5"></polyline>
+                    </svg>
+                </div> 
               </div>
 
               {selectedDay && (

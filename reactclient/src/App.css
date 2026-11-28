@@ -1,15 +1,22 @@
+@font-face {
+  font-family: 'Druk Wide Cy';
+  src: url('./assets/fonts/drukwidecyr-bold.otf') format('opentype'); 
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
-  color: #24211f;
-  background: #f5f1e9;
+  font-family: "Druk Wide Cy";
+  color: #e0cfac;
+  background: #020202;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --paper: #f5f1e9;
-  --ink: #24211f;
-  --muted: #77716a;
-  --line: #d9d2c7;
-  --accent: #b83d30;
-  --serif: Georgia, "Times New Roman", serif;
+  --paper: #020202;
+  --ink: #e0cfac;
+  --line: #e0cfac;
+  --accent: #E13C3C;
+  --serif: "Druk Wide Cy";
 }
 
 html {
@@ -29,12 +36,6 @@ body {
   line-height: 1.6;
 }
 
-img,
-video {
-  display: block;
-  max-width: 100%;
-}
-
 a {
   color: inherit;
 }
@@ -47,13 +48,55 @@ select:focus-visible {
 
 .site-header {
   position: relative;
-  z-index: 1;
-  color: var(--paper);
-  background: var(--ink);
+  z-index: 1; 
+  display: flex; 
+  justify-content: flex-end; 
+  align-items: center;      
+  gap: 20px;            
+  padding: 10px;
+  padding-top: 30px; 
+  padding-right: 30px;  
 }
 
-.site-header__inner,
-.index-page,
+.support-us-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  color: var(--ink); 
+  background-color: transparent; 
+  border: 2px solid var(--ink);    
+  border-radius: 8px;
+  font-size: 18px; 
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase; 
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.support-us-button:hover {
+  background-color: var(--ink);  
+  color: var(--paper);          
+}
+
+.image-container {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  
+  justify-content: center; 
+  padding: 20px; 
+  box-sizing: border-box; 
+}
+
+.logo-img {
+  max-width: 100%;
+  max-height: 250px; 
+  object-fit: contain; 
+}
+
+.index-page, 
 .performances,
 .afisha,
 .contacts-page,
@@ -86,7 +129,7 @@ select:focus-visible {
 
 .site-header__link {
   padding: 8px 0;
-  color: #c9c1b6;
+  color: var(--ink);
   font-size: 12px;
   letter-spacing: 0.1em;
   text-decoration: none;
@@ -96,19 +139,11 @@ select:focus-visible {
 
 .site-header__link:hover,
 .site-header__link--active {
-  color: #fff;
+  color: var(--ink);
 }
 
 .site-header__link--active {
   box-shadow: inset 0 -2px var(--accent);
-}
-
-.index-page,
-.performances,
-.afisha,
-.contacts-page,
-.theater {
-  padding-block: 56px 96px;
 }
 
 .afisha__heading,
@@ -117,12 +152,21 @@ select:focus-visible {
 .theater__heading {
   margin: 0 0 36px;
   font: 400 clamp(42px, 7vw, 76px)/0.98 var(--serif);
-  letter-spacing: -0.045em;
+  letter-spacing: -0.045em; 
+  color: var(--ink);
 }
 
 .index-section {
   margin-bottom: clamp(48px, 8vw, 96px);
 }
+
+.index-section__avdotya { 
+  min-height: 80vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  width: 100%;     
+} 
 
 .index-section__heading,
 .theater__section-title {
@@ -133,27 +177,13 @@ select:focus-visible {
   letter-spacing: -0.025em;
 }
 
-.index-video {
-  width: 100%;
-  max-height: 650px;
-  background: #171615;
-  object-fit: cover;
-}
-
-.index-section--calendar {
-  padding: clamp(32px, 5vw, 64px) clamp(16px, 3vw, 48px) 28px;
-  background: #e7ded2;
-  box-shadow: 0 0 0 100vmax #e7ded2;
-  clip-path: inset(0 -100vmax);
-}
-
 .home-calendar__title {
   margin: 0 0 36px;
-  color: #080706;
+  color: var(--ink);
   font: 800 clamp(42px, 7vw, 72px)/1 var(--serif);
   letter-spacing: -0.07em;
   text-align: center;
-  text-transform: uppercase;
+  text-transform: uppercase; 
 }
 
 .home-calendar__month-nav {
@@ -196,7 +226,7 @@ select:focus-visible {
   padding: 9px 0;
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--ink);
-  color: #080706;
+  color: var(--ink);
   font-size: 11px;
   text-align: center;
 }
@@ -224,7 +254,7 @@ select:focus-visible {
 }
 
 .home-calendar__day--has-events {
-  color: #080706;
+  color: var(--ink);
   font-weight: 800;
   -webkit-text-stroke: 0;
   cursor: pointer;
@@ -256,7 +286,9 @@ select:focus-visible {
   position: relative;
   display: flex;
   justify-content: center;
-  padding-top: 32px;
+  align-items: center;
+  padding-top: 32px; 
+  gap: 20px; 
 }
 
 .home-calendar__footer a {
@@ -407,8 +439,7 @@ select:focus-visible {
 .repertory-card__title,
 .performance__title,
 .afisha__event-title,
-.article-card__title,
-.poster-card__title {
+.article-card__title {
   margin: 0 0 8px;
   font: 400 clamp(21px, 3vw, 30px)/1.15 var(--serif);
 }
@@ -446,7 +477,6 @@ select:focus-visible {
   border-top: 1px solid var(--line);
 }
 
-.poster-card__link,
 .afisha__buy,
 .contact-card__description a {
   color: var(--ink);
@@ -456,46 +486,34 @@ select:focus-visible {
 }
 
 .index-articles,
-.index-poster,
 .theater__list {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 28px;
 }
 
-.article-card,
-.poster-card {
+.article-card {
   overflow: hidden;
-  background: #ece6dc;
 }
 
-.article-card__image,
-.poster-card__image {
+.article-card__image {
   width: 100%;
   aspect-ratio: 4 / 3;
-  background: #ddd5c9;
+  background: #ffffff;
   object-fit: cover;
   filter: saturate(0.82);
 }
 
-.poster-card__image {
-  aspect-ratio: 3 / 4;
-}
-
-.article-card__body,
-.poster-card__body {
+.article-card__body {
   padding: 20px;
 }
 
-.article-card__title,
-.poster-card__title {
+.article-card__title {
   font-size: 22px;
 }
 
 .article-card__tags,
-.article-card__date,
-.poster-card__place,
-.poster-card__date {
+.article-card__date {
   margin: 4px 0;
   color: var(--muted);
   font-size: 13px;
@@ -599,7 +617,6 @@ select:focus-visible {
   width: 88px;
   height: 120px;
   overflow: hidden;
-  background: #ddd5c9;
 }
 
 .afisha__event-image {
@@ -709,7 +726,7 @@ select:focus-visible {
 .person__image {
   width: 100%;
   aspect-ratio: 3 / 4;
-  background: #ddd5c9;
+  background: #cbcbcb;
   object-fit: cover;
   filter: saturate(0.82);
 }
@@ -734,7 +751,7 @@ select:focus-visible {
 }
 
 .person__preview {
-  color: #49443f;
+  color: #595959;
   line-height: 1.6;
 }
 
