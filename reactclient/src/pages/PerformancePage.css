@@ -30,8 +30,8 @@
 }
 
 .performance-page__image {
-  width: 600px; 
-  height: 300px; 
+  width: 450px; 
+  height: 250px; 
   aspect-ratio: 3 / 4;
   background: var(--ink);
   object-fit: cover;
