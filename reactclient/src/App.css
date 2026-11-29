@@ -999,12 +999,7 @@ select:focus-visible {
 .afisha,
 .contacts-page,
 .theater {
-  width: min(100% - 48px, 1120px);
-  margin-inline: auto;
-}
-
-.performances {
-  width: calc(100% - 20px);
+  width: min(100% - 48px);
   margin-inline: auto;
 }
 
