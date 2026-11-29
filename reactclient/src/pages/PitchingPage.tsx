@@ -10,9 +10,9 @@ const festivalImages: Partial<Record<number, string>> = {
   2026: "https://admin.masterbrus.com/storage/performance/95/regular_detail_image-b3af585852c1301baf940fda26d48e87.png"
 };
 const festivalHrefs: Partial<Record<number, string>> = {
-  2024: "./performances/pitching",
-  2025: "./performances/pitching2025",
-  2026: "./performances/bigday"
+  2024: "/performances/pitching",
+  2025: "/performances/pitching2025",
+  2026: "/performances/bigday"
 };
 
 export default function PitchingPage() {
@@ -116,7 +116,7 @@ export default function PitchingPage() {
         </h1>
         <div className="pitching-hero__line">
           <p>Эскизы будущих премьер, читки, выставки<br />и много хороших людей!</p>
-          <span>Актуальный фестиваль</span>
+          <span><Link to="/performances/bigday">Актуальный фестиваль</Link></span>
         </div>
       </section>
 
