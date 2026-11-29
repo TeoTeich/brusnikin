@@ -625,10 +625,6 @@ select:focus-visible {
   flex-direction: row-reverse;
 }
 
-.contact-card:last-child {
-  border-bottom: 1px solid var(--line);
-}
-
 .repertory-card__image,
 .performance__image {
   flex: 0 0 50%;
@@ -874,14 +870,67 @@ select:focus-visible {
 }
 
 .contact-card {
-  padding: 24px 0;
-  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  border-top: 2px solid var(--line);
 }
 
-.contact-card__title,
+.contacts-page .contacts-page__heading {
+  margin-bottom: 40px;
+}
+
+.contact-card--person {
+  display: grid;
+  grid-template-columns: 28% 44% 28%;
+  align-items: center;
+  min-height: 76px;
+}
+
+.contact-card__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
 .person__name {
   margin: 0 0 8px;
   font: 400 24px/1.2 var(--serif);
+}
+
+.contact-card__name {
+  margin: 0;
+  font: 400 clamp(20px, 2.5vw, 25px)/1.2 var(--serif);
+}
+
+.contact-card__email {
+  justify-self: end;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  text-align: right;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.contact-card--info {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  align-items: center;
+  min-height: 92px;
+  margin-top: 40px;
+  padding: 20px 28px;
+  border: 3px solid var(--accent);
+}
+
+.contact-card--info .contact-card__title {
+  font-size: 19px;
+}
+
+.contact-card--info .contact-card__description {
+  max-width: none;
+  font-weight: 700;
 }
 
 .contact-card__description {
@@ -896,6 +945,10 @@ select:focus-visible {
 
 .contact-card__description p:last-child {
   margin-bottom: 0;
+}
+
+.contact-card--info .contact-card__description p {
+  margin: 0;
 }
 
 .theater__hero {
@@ -1028,6 +1081,11 @@ select:focus-visible {
     flex: none;
     width: 100%;
   }
+
+  .contact-card--person {
+    grid-template-columns: minmax(120px, 0.8fr) minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 12px;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1081,6 +1139,27 @@ select:focus-visible {
   .contacts-page,
   .theater {
     width: calc(100% - 32px);
+  }
+
+  .contact-card--person {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .contact-card__email {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .contact-card--info {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 28px;
+    padding: 18px;
+  }
+
+  .contact-card--info .contact-card__title {
+    font-size: 17px;
   }
 
   .repertory-card,

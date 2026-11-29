@@ -1,4 +1,7 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+import TGLogo from "../assets/icons/TGlogo.svg";
+import VKLogo from "../assets/icons/VKlogo.svg";
 import type { ContactsResponse, ContactItem } from "../interfaces";
 
 const API_BASE = "https://api.masterbrus.com/contacts";
@@ -53,18 +56,66 @@ export default function ContactsPage() {
 
       {!loading && !error && contacts.length > 0 && (
         <div className="contacts-list">
-          {contacts.map((item, idx) => (
-            <ContactCard key={idx} item={item} />
-          ))}
+          {contacts
+            .map((item, idx) => ({ item, idx, ...getContactDetails(item.description) }))
+            .sort((a, b) => Number(!a.name || !a.email) - Number(!b.name || !b.email))
+            .map(({ item, idx, name, email }) => (
+              <ContactCard
+                key={`${item.title}-${idx}`}
+                item={item}
+                name={name}
+                email={email}
+              />
+            ))}
         </div>
       )}
+
+      <div className="menu-page__social-icons">
+        <Link to="https://vk.com/brusnikintsy" aria-label="ВКонтакте">
+            <img src={VKLogo} alt="" />
+        </Link>
+        <Link to="https://t.me/brusnikintsy" aria-label="Telegram">
+            <img src={TGLogo} alt="" />
+        </Link>
+      </div>
     </div>
   );
 }
 
-function ContactCard({ item }: { item: ContactItem }) {
+function getContactDetails(description: string) {
+  const parsed = new DOMParser().parseFromString(description, "text/html");
+  const visibleText = parsed.body.textContent?.replace(/\u00a0/g, " ").trim() ?? "";
+  const email = visibleText.match(/[^\s<>]+@[^\s<>]+/)?.[0] ?? "";
+  const name = email
+    ? visibleText.replace(email, "").replace(/\s+/g, " ").trim()
+    : "";
+
+  return { name, email };
+}
+
+function ContactCard({
+  item,
+  name,
+  email,
+}: {
+  item: ContactItem;
+  name: string;
+  email: string;
+}) {
+  if (name && email) {
+    return (
+      <article className="contact-card contact-card--person">
+        <h2 className="contact-card__title">{item.title}</h2>
+        <p className="contact-card__name">{name}</p>
+        <a className="contact-card__email" href={`mailto:${email}`}>
+          {email}
+        </a>
+      </article>
+    );
+  }
+
   return (
-    <article className="contact-card">
+    <article className="contact-card contact-card--info">
       <h2 className="contact-card__title">{item.title}</h2>
       <div
         className="contact-card__description"
