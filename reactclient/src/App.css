@@ -343,6 +343,11 @@ select:focus-visible {
   color: var(--ink);
 }
 
+.performance__title,
+.performance__title a {
+  text-transform: uppercase;
+}
+
 .index-section {
   margin-bottom: clamp(48px, 8vw, 96px);
 }
