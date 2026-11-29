@@ -341,6 +341,7 @@ select:focus-visible {
   font: 400 clamp(42px, 7vw, 76px)/0.98 var(--serif);
   letter-spacing: 0; 
   color: var(--ink);
+  text-transform: uppercase;
 }
 
 .performance__title,
