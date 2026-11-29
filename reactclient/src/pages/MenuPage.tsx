@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import TGLogo from "../assets/icons/TGlogo.svg";
+import VKLogo from "../assets/icons/VKlogo.svg";
 
 const menuSections = [
   {
@@ -54,6 +56,14 @@ export default function MenuPage() {
           </Link>
         </section>
       </nav>
+      <div className="menu-page__social-icons">
+        <Link to="https://vk.com/brusnikintsy">
+          <img src={VKLogo} alt="" />
+        </Link>
+        <Link to="https://t.me/brusnikintsy">
+          <img src={TGLogo} alt="" />
+        </Link>
+      </div>
     </main>
   );
 }

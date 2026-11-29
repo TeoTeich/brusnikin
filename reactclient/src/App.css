@@ -131,6 +131,22 @@ select:focus-visible {
   padding-top: 0px; 
 }
 
+.menu-page__social-icons {
+  position: fixed;
+  z-index: 2;
+  bottom: clamp(16px, 3vw, 0px);
+  left: clamp(16px, 3vw, 32px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menu-page__social-icons img {
+  display: block;
+  width: clamp(40px, 4vw, 61px);
+  height: auto;
+}
+
 .menu-page a {
   color: inherit;
 }
