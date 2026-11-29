@@ -377,19 +377,24 @@ function RepertoryCard({ item, index }: { item: RepertoryItem; index: number }) 
         loading="lazy"
       />
       <div className="repertory-card__body">
-        <h3 className="repertory-card__title">{item.name}</h3>
+        <h3 className="repertory-card__title">
+          <Link to={`/performances/${item.id}`}>{item.name}</Link>
+        </h3>
         <p className="repertory-card__subtitle">{item.title}</p>
-        {item.directors.length > 0 && (
-          <p className="repertory-card__meta">
-            <strong>Режиссёр:</strong> {item.directors.join(", ")}
-          </p>
-        )}
-        {item.upcoming_dates.length > 0 && (
-          <p className="repertory-card__meta">
-            <strong>Ближайшие даты:</strong>{" "}
-            {item.upcoming_dates.map(formatShortDate).join(", ")}
-          </p>
-        )}
+        <div className="repertory-card__details">
+          {item.directors.length > 0 && (
+            <p className="repertory-card__meta">
+              <strong>Режиссёр</strong>
+              {item.directors.join(", ")}
+            </p>
+          )}
+          {item.upcoming_dates.length > 0 && (
+            <p className="repertory-card__meta">
+              <strong>Ближайшие даты</strong>
+              {item.upcoming_dates.map(formatShortDate).join(", ")}
+            </p>
+          )}
+        </div>
       </div>
     </article>
   );

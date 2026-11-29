@@ -588,10 +588,18 @@ select:focus-visible {
 .repertory-card,
 .performance {
   display: flex;
-  gap: 28px;
-  align-items: flex-start;
-  padding: 24px 0;
+  gap: clamp(24px, 3vw, 40px);
+  align-items: stretch;
+  padding: 32px 0;
   border-top: 1px solid var(--line);
+}
+
+.repertory-card {
+  border-top: 0;
+}
+
+.performance {
+  border-top: 0;
 }
 
 .repertory-card--reverse,
@@ -599,17 +607,17 @@ select:focus-visible {
   flex-direction: row-reverse;
 }
 
-.repertory-card:last-child,
-.performance:last-child,
 .contact-card:last-child {
   border-bottom: 1px solid var(--line);
 }
 
 .repertory-card__image,
 .performance__image {
-  height: 400px; 
-  width: 600px;
-  aspect-ratio: 3 / 4;
+  flex: 0 0 50%;
+  width: 50%;
+  min-width: 0;
+  height: auto;
+  aspect-ratio: 16 / 9;
   background: var(--ink);
   object-fit: cover;
   filter: saturate(0.82);
@@ -617,35 +625,65 @@ select:focus-visible {
 
 .repertory-card__body,
 .performance__body {
-  flex: 1 1 auto;
+  flex: 1 1 50%;
   min-width: 0;
 }
 
 .repertory-card__title,
-.performance__title,
+.performance__title {
+  margin: 0 0 16px;
+  font: 400 clamp(28px, 4vw, 54px)/1.05 var(--serif); 
+  text-transform: uppercase;
+}
+
 .afisha__event-title {
   margin: 0 0 8px;
   font: 400 clamp(21px, 3vw, 30px)/1.15 var(--serif);
 }
 
+.repertory-card__title a,
+.performance__title a {
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
 .repertory-card__subtitle,
 .performance__subtitle {
-  margin: 0 0 12px;
+  margin: 0;
   color: var(--ink);
-  font-size: 16px;
+  font-size: clamp(16px, 1.5vw, 21px);
+  line-height: 1.4;
 }
 
 .repertory-card__meta,
 .performance__meta {
-  margin: 4px 0;
+  margin: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
+  line-height: 1.4;
 }
 
 .repertory-card__meta strong,
 .performance__meta strong {
+  display: block;
   color: var(--ink);
   font-weight: 600;
+}
+
+.repertory-card__body,
+.performance__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.repertory-card__details,
+.performance__details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: auto;
 }
 
 .afisha__days {
@@ -961,6 +999,18 @@ select:focus-visible {
     grid-template-columns: 1fr;
     gap: 16px;
   }
+
+  .repertory-card,
+  .performance {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .repertory-card__image,
+  .performance__image {
+    flex: none;
+    width: 100%;
+  }
 }
 
 @media (max-width: 600px) {
@@ -1024,13 +1074,19 @@ select:focus-visible {
 
   .repertory-card__image,
   .performance__image {
-    flex-basis: 96px;
-    width: 96px;
+    flex-basis: 100%;
+    width: 100%;
   }
 
   .repertory-card__subtitle,
   .performance__subtitle {
     font-size: 14px;
+  }
+
+  .repertory-card__details,
+  .performance__details {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 
   .afisha__event {

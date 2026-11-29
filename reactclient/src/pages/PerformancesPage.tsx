@@ -87,8 +87,11 @@ export default function PerformancesPage() {
 
       {!loading && !error && performances.length > 0 && (
         <div className="performances__list">
-          {performances.map((p) => (
-            <article key={p.id} className="performance">
+          {performances.map((p, index) => (
+            <article
+              key={p.id}
+              className={`performance${index % 2 === 1 ? " performance--reverse" : ""}`}
+            >
               <img
                 className="performance__image"
                 src={p.image}
@@ -96,20 +99,24 @@ export default function PerformancesPage() {
                 loading="lazy"
               />
               <div className="performance__body">
-                <h2 className="performance__title"><Link to={`/performances/${p.id}`}>{p.name}</Link></h2>
+                <h2 className="performance__title">
+                  <Link to={`/performances/${p.id}`}>{p.name}</Link>
+                </h2>
                 <p className="performance__subtitle">{p.title}</p>
-                {(p.directors ?? []).length > 0 && (
-                <p className="performance__meta">
-                  <strong>Режиссёр:</strong> {normalizeDirectors(p.directors).join(", ")}
-                </p>
-              )}
-              {(p.upcoming_dates ?? []).length > 0 && (
-                <p className="performance__meta">
-                  <strong>Ближайшие даты:</strong>{" "}
-                  {(p.upcoming_dates ?? []).map((d) => formatShortDate(d)).join(", ")}
-                </p>
-              )}
-
+                <div className="performance__details">
+                  {(p.directors ?? []).length > 0 && (
+                    <p className="performance__meta">
+                      <strong>Режиссёр</strong>
+                      {normalizeDirectors(p.directors).join(", ")}
+                    </p>
+                  )}
+                  {(p.upcoming_dates ?? []).length > 0 && (
+                    <p className="performance__meta">
+                      <strong>Ближайшие даты</strong>
+                      {(p.upcoming_dates ?? []).map((d) => formatShortDate(d)).join(", ")}
+                    </p>
+                  )}
+                </div>
               </div>
             </article>
           ))}
