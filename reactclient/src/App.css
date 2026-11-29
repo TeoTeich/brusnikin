@@ -996,11 +996,15 @@ select:focus-visible {
 }
 
 .index-page, 
-.performances,
 .afisha,
 .contacts-page,
 .theater {
   width: min(100% - 48px, 1120px);
+  margin-inline: auto;
+}
+
+.performances {
+  width: calc(100% - 20px);
   margin-inline: auto;
 }
 
@@ -1078,7 +1082,6 @@ select:focus-visible {
 
 @media (max-width: 520px) {
   .index-page,
-  .performances,
   .afisha,
   .contacts-page,
   .theater {
