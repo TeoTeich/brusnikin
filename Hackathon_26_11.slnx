@@ -3,7 +3,6 @@
     <Build />
     <Deploy />
   </Project>
-  <Project Path="Backend/Backend.csproj" Id="b17332bc-70ca-43d5-9c57-e1d5b08a8500" />
   <Project Path="docker-compose.dcproj">
     <Build />
   </Project>

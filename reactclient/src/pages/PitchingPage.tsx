@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import type { Performance, Person, TheaterData } from "../interfaces";
 
-const festivalYears = [2024, 2025, 2026];
+const festivalYears = [2021, 2022, 2023, 2024, 2025, 2026];
 const performanceIds = ["avdotya", "00447", "plotnik", "grisha", "purga"];
 const festivalImages: Partial<Record<number, string>> = {
   2024: "https://admin.masterbrus.com/storage/performance/76/regular_detail_image-615080f2dc186cc07cd06defdc72e906.png",
@@ -138,9 +138,9 @@ export default function PitchingPage() {
           </p>
         </div>
 
-        <div className="pitching-about__lower">
+        <div className="pitching-about__lower"> 
           <p className="pitching-about__quote">
-            Мы создаём пространство, где зритель перестает быть наблюдателем и становится соавтором.
+            Мы создаём <br/> пространство, где <br/> зритель перестает <br/> быть наблюдателем <br/> и становится <br/> соавтором.
           </p>
           <div className="pitching-about__diagram">
             <div className="pitching-stats">
@@ -161,7 +161,8 @@ export default function PitchingPage() {
               className={selectedYear === year ? "is-active" : ""}
               aria-pressed={selectedYear === year}
               onClick={() => setSelectedYear(year)}
-              key={year}
+              key={year} 
+              disabled={year != 2024 && year != 2025 && year != 2026}  
             >
               {String(year).slice(-2)}
             </button>
@@ -216,7 +217,7 @@ export default function PitchingPage() {
               key={performance.id}
             >
               <div className="pitching-project__copy">
-                <h3 className="pitching-project__code">{performance.name}</h3>
+                <p className="pitching-project__code">{performance.name}</p>
                 <h4>{performance.title}</h4>
                 <div className="pitching-project__details">
                   <p>

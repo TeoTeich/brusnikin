@@ -25,14 +25,14 @@
   --serif: "Druk Wide Cy";
 }
 
-:root {
+/*:root {
   color: #111111;
   background: #ffffff;
   --paper: #ffffff;
   --ink: #111111;
   --line: #111111;
   --accent: #e13c3c;
-}
+}*/
 
 :root[data-page="/menu"] {
     color: #ffffff;
@@ -1051,7 +1051,9 @@ select:focus-visible {
 .index-page, 
 .afisha,
 .contacts-page,
-.theater {
+.theater,
+.pitching-page, 
+.performances {
   width: min(100% - 48px);
   margin-inline: auto;
 }
@@ -1209,15 +1211,10 @@ select:focus-visible {
   }
 }
 
-.pitching-page {
-  width: min(100% - 48px, 1120px);
-  margin-inline: auto;
-  overflow: hidden;
-}
-
 .pitching-hero {
-  min-height: 310px;
-  padding: 34px clamp(24px, 5vw, 56px) 28px;
+  padding: 34px clamp(24px, 5vw, 56px) 28px; 
+  padding-left: 200px; 
+  padding-right: 200px; 
 }
 
 .pitching-hero__title,
@@ -1232,11 +1229,8 @@ select:focus-visible {
 }
 
 .pitching-hero__title {
-  max-width: 860px;
-  margin: 0;
-  font-size: clamp(38px, 6.6vw, 72px);
-  line-height: 0.95;
-  letter-spacing: 0;
+  font-size: 50px; 
+  line-height: normal;
 }
 
 .pitching-hero__line {
@@ -1250,7 +1244,7 @@ select:focus-visible {
 .pitching-hero__line p,
 .pitching-hero__line span {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.25;
 }
 
@@ -1280,7 +1274,7 @@ select:focus-visible {
 .pitching-festival,
 .pitching-stage,
 .pitching-people {
-  padding: 36px clamp(24px, 5vw, 56px);
+  padding: 36px clamp(24px, 5vw, 56px); 
 }
 
 .pitching-section-title,
@@ -1302,30 +1296,31 @@ select:focus-visible {
 
 .pitching-about__header {
   display: grid;
-  grid-template-columns: 1fr 245px;
+  grid-template-columns: 1fr 500px;
   align-items: start;
-  margin-bottom: 28px;
+  margin-bottom: 28px; 
+  padding-left: 300px;
 }
 
 .pitching-about__header p {
-  margin: 4px 0 0;
   color: var(--accent);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.25; 
+  text-transform: uppercase; 
 }
 
 .pitching-about__copy {
-  max-width: 760px;
+  max-width: 900px;
+  padding-left: 300px;
 }
 
 .pitching-about__lower {
   display: grid;
   grid-template-columns: 190px minmax(0, 1fr);
-  gap: 28px;
+  gap: 28px; 
   align-items: end;
   min-height: 230px;
-  margin-top: 18px;
 }
 
 .pitching-about__quote {
@@ -1381,7 +1376,7 @@ select:focus-visible {
 }
 
 .pitching-stats span {
-  font-size: 10px;
+  font-size: 14px;
   line-height: 1.1;
 }
 
@@ -1406,6 +1401,10 @@ select:focus-visible {
   text-align: center;
   font-size: 11px;
   cursor: pointer;
+}
+
+.pitching-timeline button:disabled {
+  color: #888; 
 }
 
 .pitching-timeline button::after {
@@ -1440,7 +1439,6 @@ select:focus-visible {
 
 .pitching-festival-card {
   grid-column: 1 / -1;
-  justify-self: center;
   width: calc((100% - 24px) / 2);
 }
 
@@ -1569,7 +1567,12 @@ select:focus-visible {
 }
 
 .pitching-stage h3 {
-  margin-bottom: 20px;
+  margin-bottom: 40px;
+} 
+
+.pitching-stage p {
+  letter-spacing: 0;
+  font-family: var(--serif);
 }
 
 .pitching-project {
@@ -1671,14 +1674,10 @@ select:focus-visible {
   justify-content: space-between;
 }
 
-.pitching-project__code {
-  font: 900 clamp(36px, 5vw, 64px)/0.9 var(--serif);
-  letter-spacing: 0;
-}
-
 .pitching-project__copy h4 {
   max-width: 360px;
-  margin: auto 0 18px;
+  margin-top: 0px; 
+  margin-bottom: 110px;
   font-size: 16px;
   line-height: 1.2;
 }
@@ -1766,19 +1765,19 @@ select:focus-visible {
 .pitching-people__track h3 {
   max-width: 130px;
   margin: 8px 0 0;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.15;
 }
 
 /* Container styles */
 .pitching-join {
   padding: 40px;
-  font-family: sans-serif; /* Use your project's font */
+  padding-left: 200px;
+  font-family: sans-serif; 
 }
 
 .pitching-join__content {
   display: grid;
-  /* Left column = 122px (the horizontal line of the SVG), Right column = auto */
   grid-template-columns: 122px 1fr; 
   grid-template-rows: auto auto;
   gap: 0 40px;

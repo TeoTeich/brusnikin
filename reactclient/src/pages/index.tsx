@@ -106,6 +106,7 @@ export default function IndexPage() {
               <video
                 className="logo-img"
                 src="../images/avdosya log.mp4"
+                //src="https://admin.masterbrus.com/storage/setting/1/video-23a992598674d54816b05d50d00cf755.mp4"
                 autoPlay
                 muted
                 loop
